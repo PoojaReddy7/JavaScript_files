@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>ROCK-PAPER-SCISSOR2</title>
+
+   <style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    #parent-container{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        height: 100vh;
+        /* border: 2px solid; */
+    }
+    .container
+    {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 25vh;
+        gap: 60px;
+        /* border: 2px solid; */
+    }
+
+    .pos{
+        position: relative;
+        height: 20vh;
+        width: 40vh;
+        border: 2px solid;
+    }
+    h1{
+        height: 100%;
+        width: 100%;
+        font-size: 5rem;
+    }
+
+    .btn{
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        padding: 10px;
+        font-size: 1.5rem;
+        border-radius: 10px;
+        margin: 10px;
+    }
+
+    .btn:hover{
+        background-color: rgb(195, 195, 107);
+        border: none;
+    }
+
+    #game{
+        height: 40vh;
+        width: 70%;
+        font-size: 3rem;
+        text-align: center;
+        position: relative; 
+        margin: 10px 20px 10px 15%;
+        display: flex;
+        gap: 10%;
+        justify-content: center;
+        align-items: center;    
+        /* flex-direction: column;   */
+        /* border: 2px solid; */
+    }
+
+    #random{
+        padding: 10px;
+        font-size: 1.5rem;
+        border-radius: 10px;
+    }
+  
+
+   </style>
+</head>
+
+<body>
+
+     <H1> HELLO FOLKS</H1>
+    <div id="parent-container">
+
+        <div class="container">
+
+                <div id="rock"  class="pos">
+                     <h1>✊🏼</h1>
+                     <button class="btn"   onclick="rock()">rock</button>
+                </div>
+
+                <div id="paper"  class="pos">
+                    <h1>🤚🏼</h1>
+                    <button class="btn"  onclick="paper()">paper</button>
+                </div>
+
+                <div id="scissor"  class="pos">
+                    <h1>✂️</h1>
+                    <button class="btn"  onclick="scissor()">scissor</button>
+                </div>
+         </div>
+
+
+<!-- random emoji  -->
+           <div id="game">
+                 <button id="random"  onclick="random()">Generate Random</button>
+                 <div id="my_choice"> </div>
+                 <div id="computer-choice"> </div>
+            </div>
+
+    </div>
+
+    
+    <script> 
+
+        var computer=['✊🏼' , '🤚🏼', '✂️']
+        var ComOutput;
+        var myOutput;
+
+        function rock(){
+            myOutput=document.getElementById("my_choice").textContent='✊🏼';
+         }
+
+        function paper(){
+            myOutput= document.getElementById("my_choice").textContent='🤚🏼';
+         }
+
+        function scissor(){
+            myOutput=document.getElementById("my_choice").textContent='✂️';
+         }
+
+        function random(){
+            var Index=Math.floor(Math.random()*3);
+            ComOutput=computer[Index];
+            document.getElementById("computer-choice").textContent=ComOutput;
+        
+
+        if(ComOutput === myOutput){
+             alert( ` you :  ${myOutput}   \n  computer: ${ComOutput} \n "Tie" `);
+        }
+
+        else if((myOutput== '✊🏼' && ComOutput=='🤚🏼') || 
+               (myOutput== '✊🏼' && ComOutput=='✂️') ||
+               (myOutput== '✂️' && ComOutput=='🤚🏼') ) {
+                alert( ` you :  ${myOutput}   \n  computer: ${ComOutput} \n "you won" `);
+        }
+            
+        else{
+            alert( ` you :  ${myOutput}   \n  computer: ${ComOutput} \n  "computer won" `);
+        }
+    }
+
+    </script>
+</body>
+</html>

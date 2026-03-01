@@ -1,0 +1,23 @@
+<!-- We trying to change the title of our webpage using JavaScript inside the <head> tag. But sometimes, this can cause issues because the browser hasn’t finished loading the whole page yet.
+✅ The solution: Use defer
+The defer attribute tells the browser:
+“Wait until the whole HTML is loaded, then run this script.” -->
+
+
+<!-- Use defer when we try to write script code in head tag(when we want to change title) -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Defer</title>
+
+    <script defer>
+        console.log(document.title); 
+        document.title="DOM CLASS";  // it will be changed in console
+        console.log(document.head);    
+</script>
+</head>
+<body>
+    
+</body>
+</html>

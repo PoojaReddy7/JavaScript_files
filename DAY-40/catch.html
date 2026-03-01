@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Catch</title>
+</head>
+<body>
+    <script>
+
+        let users = async () => {
+        
+            try{
+            //  let api = await fetch("https://api.github.com/users");   //-> valid url
+             let api = await fetch("https://api.ghub.com/users");        //-> invalid url to show catch block       
+             let jsonFormat = await api.json();
+             console.log(jsonFormat);
+         }
+
+        catch(err){
+            console.log("The error is: "+ err);
+        }
+
+        finally{
+            console.log("This block will execute anyway(will be executed if try executed or catch executed)");
+        }
+    }
+
+ users();
+           
+    </script>
+</body>
+</html>

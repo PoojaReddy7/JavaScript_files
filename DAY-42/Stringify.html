@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Stringify</title>
+</head>
+<body>
+    <h1>Converts JavaScript to to JSON Object</h1>
+
+    <script>
+        let obj ={
+            name : 'pooja',
+            age  : 21,
+            hobbies : 'eating'
+        }
+
+        console.log(obj);        // {name: 'pooja', age: 21, hobbies: 'eating'}
+
+        console.log(JSON.stringify(obj));      // {"name":"pooja","age":21,"hobbies":"eating"}
+        
+        
+// Example-2
+        let data = {
+            name : 'pooja',
+            age  : 21,
+            hobbies : undefined,
+            printName : function () {print()}
+        }
+
+        console.log(data);
+        let result = JSON.stringify(data)
+        console.log(result);
+        
+        
+
+// -------------------- RULES OF JSON ----------------------
+//   1. FUNCTIONS, UNDEFINED ARE NOT ALLOWED ❌
+//   2. ONLY PRIMITIVE VALUES ARE ALLOWED (NUMBER, STRING, BOOLEAN, NULL) ✅
+//   3. OBJECTS AND ARRAYS ARE ALLOWED ✅
+//   4. KEYS MUST BE STRINGS AND WRAPPED IN DOUBLE QUOTES ✅
+//   5. VALUES MUST BE VALID JSON DATA TYPES (STRING, NUMBER, OBJECT, ARRAY, BOOLEAN, NULL) ✅
+//   6. NO TRAILING COMMAS ALLOWED ❌
+//   7. SPECIAL CHARACTERS IN STRINGS MUST BE ESCAPED ✅
+//   8. JSON MUST BE IN UTF-8 ENCODING ✅
+//   9. JSON IS CASE SENSITIVE ✅
+//   10. JSON CANNOT CONTAIN COMMENTS ❌
+// --------------------------------------------------------
+    </script>
+</body>
+</html>

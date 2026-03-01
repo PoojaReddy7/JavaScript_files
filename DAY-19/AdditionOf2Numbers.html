@@ -1,0 +1,27 @@
+ <!-- Addition of two numbers by taking the input from end user -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Addition of two numbers</title>
+</head>
+<body>
+    
+    <h1 id="text">Addition of a and b is :</h1>
+    <script>
+
+var a =parseInt(prompt("Enter your first number"));
+console.log(a);
+
+var b =parseInt(prompt("Enter your second number"));
+console.log(b);
+
+var c=a+b
+console.log("addition of "+a+ " and "+b+" is :"+c);
+text.textContent=c;       //it will display on outputscreen (or) browser 
+
+//innerHTML can also be used instead of textContent
+// text.innerHTML=c;         text -> id of h1 tag
+    </script>
+</body>
+</html>

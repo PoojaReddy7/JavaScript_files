@@ -1,0 +1,31 @@
+<!-- IT FOLLOWS TOP TO BOTTOM APPROACH -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>LEXICAL REFERENCE</title>
+</head>
+<body>
+    <script>
+        // Parent cannot access child
+//Child can access child
+
+// Snippet 1
+function demo(){
+    var a =10;
+
+        function inner(){
+            console.log(a);    //10         
+         }
+
+    inner();
+    console.log(a);   //10
+    
+}
+demo();
+console.log("------------");
+
+
+    </script>
+</body>
+</html>

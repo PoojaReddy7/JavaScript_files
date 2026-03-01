@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document</title>
+</head>
+<body>
+
+    <h1 id="msg"> </h1>
+    <h1 id="msg1"> </h1>
+    <h1 id="msg2"> </h1>
+
+    <script>
+        // var allows duplicates but, let/const does not allow duplicates
+
+        var a =10;
+        var a =50;
+        console.log(a);        //50
+
+        let b= 30;
+        // let b=50;          //-> we cannot reinitialze 
+        // console.log(b);
+
+        const c= 5;
+        // const c=10;    //-> we cannot reinitialze 
+        // console.log(c);
+        
+        
+        var s1 = "pooja"
+        // let s1 ="sweety"       //error -> s1 is already declared
+        console.log(s1);
+        
+
+
+        // object is present, value is not present -> undefined
+        // var -> global scope,         let/const-> script scope
+        var value ="sanju";
+        console.log(window.value);      //sanju
+
+         let value1 ="sweety";
+        console.log(window.value1);    //undefined
+
+         const value2 ="nadhan";
+        console.log(window.value2);    ////undefined
+        
+    </script>
+</body>
+</html>

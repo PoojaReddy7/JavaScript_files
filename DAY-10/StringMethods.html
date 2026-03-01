@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+     <title>String Methods</title>
+</head>
+<body>
+    <script>
+        var str= "Hello World";
+        console.log("Original String: "+str);         //Hello World
+        console.log("Length of string: "+str.length); //11
+        console.log("Uppercase: "+str.toUpperCase()); //HELLO WORLD
+        console.log("Lowercase: "+str.toLowerCase()); //hello world
+        console.log(str.charAt(0)); //H
+        console.log(str.slice(0,4)); //Hell
+        console.log(str.charAt(str.length -1)); //d
+        console.log(str.split("")); //['H', 'e', 'l', 'l', 'o', ' ', 'W', 'o', 'r', 'l', 'd']
+        console.log(str.split("").length); //11
+        
+        console.log(str.split(" ")); //['Hello', 'World']
+        console.log(str.split(" ").length); //2
+
+         console.log(str.split(","));  //['Hello World']
+        console.log(str.split(",").length); //1
+
+
+        // trim method
+        var str2="   Hello World   ";
+        console.log("Original String with spaces: '"+str2+"'");  //'   Hello World   '
+        console.log("After trim: "+str2.trim()); //Hello World
+
+        //includes method -> Does the string include 'World'?
+        console.log(str.includes("World")); //true
+        console.log(str2.includes("w")) //false
+        console.log(str2.includes("W")) //true
+
+
+        var FirstName="Pooja";
+        var LastName="Reddy";
+        console.log(FirstName.concat(LastName)); //Pooja Reddy
+        console.log(FirstName.slice(0,2)); //Po
+         
+        //indexOf method
+        // returns the index of first occurrence of specified text in a string
+        var s="Hello World, welcome to the World of JavaScript";
+        console.log("Index of 'World': "+s.indexOf("World")); //6
+        console.log("Index of 'JavaScript': "+s.indexOf("JavaScript")); //36
+        console.log("Index of 'world': "+s.indexOf("world")); //-1 (case sensitive)
+        console.log("Index of 'world': "+s.indexOf("to")); //21
+    </script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>login</title>
+</head>
+<body>
+    <h1>Welcome to login page</h1>
+    <form action="">
+        <input type = "text" placeholder="username"  id="textField">
+        <br><br>
+        <input type = "password" placeholder="password"  id="passwordField">
+        <br><br>
+        <button onclick = "login()"> login</button>
+    </form>
+
+    <p>new user? <a href="registration.html">Register</a></p>
+
+    <script>
+        let login=()=>{
+            let textField=document.getElementById("textField").value;
+            let passwordField=document.getElementById("passwordField").value;
+           
+           let regName= localStorage.getItem("username")
+           let regPassword= localStorage.getItem("password")
+
+           if(textField===regName  &&  passwordField===regPassword){
+            alert("Login  successfull..")
+            open("home.html")
+           }
+        else{
+            alert("Invalid Credentials")
+         }
+    }
+              
+    </script>
+</body>
+</html>

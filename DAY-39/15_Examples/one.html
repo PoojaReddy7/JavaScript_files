@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        /* --------------------1----------------------
+            API: https://dummyjson.com/posts
+                  Questions:
+                  List all post titles
+                  Filter posts with likes > 100
+                  Total number of likes
+                  Sort posts by views*/
+        let postApi = fetch("https://dummyjson.com/posts");
+        // console.log(postApi);
+        postApi.then((res) => res.json())
+            .then(data => {
+                console.log(data);
+                console.log(data.posts.map(p => p.title));
+                console.log(data.posts.filter(p => p.reactions.likes > 100));
+                console.log("Total no.of likes:", data.posts.reduce((acc, val) => acc + val.reactions.likes, 0));
+                console.log("Sort Posts by views:", data.posts.sort((a, b) => a.views - b.views));
+                console.log([...data.posts].sort((a, b) => a.views - b.views));
+            });
+    </script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!-- When we click the button then the result should be display with in the button itself -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task</title>
+</head>
+<body>
+
+    <button onclick="printDate()" class="DT">Print date</button> <span>?</span>  
+    <br> <br>
+    <button onclick="time()" class="DT">Print Time</button> <span>?</span>
+    
+    <script>
+
+       var date=new Date();
+       var dateTarget = document.getElementsByClassName("DT");
+
+       function printDate(){
+          dateTarget[0].innerHTML = `<b> ${date.toLocaleDateString()} </b> `;
+       }
+
+         function time(){
+             dateTarget[1].textContent = date.toLocaleTimeString();
+         }    
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!-- only when functions are bundeling together(nesting)-> lexical environment is created -->
+ <!DOCTYPE html>
+ <html>
+ <head>
+    <title>Closure</title>
+ </head>
+ <body>
+    <h1> SEE THE CLOSURE IN CONSOLE BY DEBUGGING</h1>
+
+    <script>
+              
+        function outer1(){        //closure (outer1)
+            var a=10;
+            console.log("Outer Called");
+
+              function inner1(){
+                 console.log("Inner Function"); 
+                 console.log(a);     //when we access this variable outer1 function will form closure
+                 
+                     function sub1(){
+                        console.log("Sub Called");
+                      }  
+                 sub1();       
+                }
+          inner1();        
+        }
+
+outer1();   // calling outside the function
+
+    </script>
+ </body>
+ </html>
+
+
+ <!-- -----------------NOTES----------------- -->
+
+CLOSURE: WHEN A FUNCTION IS BUNDLED TOGETHER SURROUNDED/ALONG WITH IT'S LEXICAL REFERENCES FORMS A CLOSURE.
+            OR IN OTHER WORDS,
+            AN INNER FUNCTION CAN ACCESS THE VARIABLES OF OUTER FUNCTION, EVEN THOUGH AFTER EXECUTION.
+    
+    
+
+
+
+
+

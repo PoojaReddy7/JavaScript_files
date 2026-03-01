@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>RANDOM EMOJI GENERATOR</title>
+   <style>
+     #container {
+        height: 30vh;
+        width: 30%;
+        border: solid;
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 5rem;
+     }
+   </style>
+</head>
+<body>
+   <button onclick="generateEmoji()">Generate Emoji</button>
+   <div id="container">  
+       <h4>😁</h4>
+   </div>
+
+   <script>
+       let emojis = ["🥰","🤪","😍","🙏","😀","😶","😑","😐","🤨","🤔","🫡","🤩","🤗","🙂","☺","😚","🥲","😙","😗","😘","😎","😋","😊","😉","😆","😅"];
+
+       let res = document.getElementById("container");
+
+       function generateEmoji() {
+        
+           var finalres=Math.floor(Math.random()*6)
+           res.textContent=emojis[finalres];
+
+         // document.getElementById("container").textContent=emojis[Math.floor(Math.random()*6)];
+
+           //    if (emojis.length === 0) {
+        //        res.innerHTML = "<h4>🎉 No more emojis!</h4>";
+        //        return;
+        //    }
+        //    let value = Math.floor(Math.random() * emojis.length);
+        //    let chosen = emojis.splice(value, 1)[0]; // remove chosen emoji
+        //    res.innerHTML = "<h4>" + chosen + "</h4>";
+
+       }
+   </script>
+</body>
+</html>

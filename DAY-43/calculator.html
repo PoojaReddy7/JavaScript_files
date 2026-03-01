@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mam</title>
+</head>
+<body>
+    <input type="text" name="" id="data">    <!-- readonly attribute-->
+
+    <table border cellspacing="2" cellpadding="10">
+        <tr>
+            <td colspan="2" onclick="ClickIt()"  value="99">CE</td>
+            <td onclick="getValue(event)">*</td>
+            <td onclick="getValue(event)">/</td>      <!-- parameter-->
+        </tr>
+
+        <tr>
+            <td  onclick="getValue(event)">7</td>
+            <td  onclick="getValue(event)">8</td>
+            <td  onclick="getValue(event)">9</td>
+            <td  onclick="getValue(event)">-</td>
+        </tr>
+
+        <tr>
+            <td  onclick="getValue(event)">4</td>
+            <td  onclick="getValue(event)">5</td>
+            <td  onclick="getValue(event)">6</td>
+            <td  onclick="getValue(event)">+</td>
+        </tr>
+
+        <tr>
+            <td  onclick="getValue(event)">1</td>
+            <td  onclick="getValue(event)">2</td>
+            <td  onclick="getValue(event)">3</td>
+            <td rowspan="2"  onclick="equals()">=</td>
+        </tr>
+
+        <tr>
+            <td  onclick="getValue(event)">0</td>
+            <td  onclick="getValue(event)">.</td>
+            <td  onclick="getValue(event)">%</td>
+        </tr>
+
+    </table>
+
+    <script>
+        let data=document.getElementById("data");
+        console.log(data);
+        
+         ClickIt = () => data.value="";       //empty string
+
+            // function getValue(e){
+            //     // console.log(e);   //pointer event  will opened in console(dev tools)
+            //     // console.log(e.target);  //targetting whole tag
+            //     console.log(e.target.innerHTML);  //targetting particilar text either *,/,1,2)
+            //     // data.value=e.target.innerHTML;  -> adding to input field
+            //     data.value+=e.target.innerHTML;
+            // }
+            let getValue = (e) => data.value+=e.target.innerHTML;
+
+            let equals =() => data.value = eval(data.value)
+      
+    </script>
+</body>
+
+</html>

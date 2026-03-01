@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <input  id="textfield"  type="text">
+
+    <script>
+
+        let textfield = document.getElementById("textfield");
+
+        window.addEventListener("keypress", (event) => {     //parameter event is used to capture the key pressed(mandatory)
+            console.log(event.key);   // to display the key pressed in the console
+                 if(event.key==="Enter"){
+                    alert("You pressed the Enter key.");
+                  }
+        });
+    </script>
+</body>
+</html>

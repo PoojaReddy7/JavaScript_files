@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <H1>Value  Vs  Reference</H1>
+    <h3>Primitive (number, string, null, undefined, boolean): primitive type always compares values</h3>
+    <h3>NON-Primitive (array, object, function): NON-primitive type always compares reference/address</h3>
+<!-- primitive holds -> values -->
+<!-- non-primitive holds -> reference -->
+    <script>
+// PRIMITIVE
+        let a =10;    //->NUMBER
+        let b =10;
+        console.log(a===b);     //true
+
+
+        let str1 ="pooja";    //->NUMBER
+        let str2 ="pooja";
+        console.log(a===b);     //true
+
+
+        
+// NON-PRIMITIVE
+        let a1 =[10]  //->ARRAY
+        let a2 =[10]
+        console.log(a1===a2);  //false
+        
+
+        let B1 ={A:10}  //->OBJECT
+        let B2 ={A:10}
+        console.log(B1===B2);  //false
+        
+    </script>
+</body>
+</html>

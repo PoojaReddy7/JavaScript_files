@@ -1,0 +1,26 @@
+<!-- -----------------------in console------------------- -->
+<!-- window.innerHeight  = It will give u the whole window's height -->
+<!-- window.innerWidth  = It will give u the whole window's width --> 
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>resize</title>
+</head>
+<body>
+    <input  id="textfield"  type="text">
+
+    <script>
+
+        let textfield = document.getElementById("textfield");
+
+        window.addEventListener("resize", (event) => {    
+            console.log("hiii");
+             
+            console.log(innerHeight);  // to display the height of the window in the console
+            console.log(innerWidth);  // to display the width of the window in the console
+            
+        });
+    </script>
+</body>
+</html>

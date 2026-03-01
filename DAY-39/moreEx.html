@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>api fetching</title>
+</head>
+
+<body>
+    <script>
+        let api = fetch("http://universities.hipolabs.com/search?country=India")
+        console.log(api);
+
+        api.then(res => res.json()).then(data => {
+            console.log(data);
+            console.log(data.map(name => name.name));
+            console.log(data.filter(res => res.domains[0].includes(".ac.in")));//210
+            console.log(data.sort((a, b) => a.name.localeCompare(b.name))
+                .map(res => res.name));
+            console.log(data.reduce((acc) => acc + 1, 0));
+
+        });
+
+        //--------------------2--------------------------------
+        let api2 = fetch("https://fakestoreapi.com/carts")
+        console.log(api2);
+
+        api2.then(res => res.json()).then(data => {
+            console.log(data);
+            console.log(data.map(res => res.userId));
+            console.log(data.filter(res => res.products.some(p => p.quantity > 2)));
+            // console.log(data.reduce((acc, val) => { return acc+val .products.length},0));
+            console.log(data.reduce((acc,val) => acc+val.products.length,0));
+            console.log(data.sort((a,b) =>  new Date (a.date) - new Date(b.date)))
+          
+        });
+
+
+
+    </script>
+</body>
+
+</html>

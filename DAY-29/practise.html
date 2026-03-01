@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>  onmouseover  </title>
+
+    <style>
+        button{
+            padding: 25px;
+            border-radius: 15px;
+            margin-right: 50px;
+        }
+
+        #yes{
+            color: green;
+            font-size: 1.5rem;
+        }
+         #yes:hover{
+            background-color: green;
+            color: white;
+        }
+
+         #nobtn{
+            color: red;
+            font-size: 1.5rem;
+        }
+
+         #nobtn:hover{
+             background-color: red;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <h1> I HATE YOU RIGHT?</h1>
+
+    <div>
+        <button id="yes"  onclick="funYes()"> YES</button> 
+        <button id="nobtn"   onmouseover="funNo()"> NO</button> 
+    </div>
+
+    <div>
+        <h2 id="msg"></h2>
+    </div>
+
+    <script>
+       function funYes(){
+        document.getElementById("msg").textContent="ok Then , It's god's plan";
+        }
+
+        function funNo(){
+            nobtn.style.position="absolute";
+        document.getElementById("nobtn").style.left=Math.random() * 40 + "%";
+        document.getElementById("nobtn").style.bottom=Math.random() * 40 + "%";
+        }
+    </script>
+</body>
+</html>
+
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html>
+<head>
+   <title>Document</title>
+</head>
+<body>
+
+   <div>
+    <button id="yesbtn" onclick="yesfun()"> YES </button>
+    <button id="nobtn" onmouseover="nofun()"> NO </button>
+   </div>
+
+   <div>
+    <p id="text"> </p>
+</div>
+
+    <script>
+        function yesfun(){
+            document.getElementById("text").textContent="ok mic.."
+            document.getElementById("yesbtn").scr='C:\Users\pooja\OneDrive\Pictures\Camera Roll\me-sunj.jpg'
+        }
+
+        function nofun(){
+            nobtn.style.position="absolute";
+            document.getElementById("nobtn").style.left=Math.random() * 40 +"%";
+            document.getElementById("nobtn").style.top=Math.random() * 40 +"%";
+        }
+
+
+    </script>
+</body>
+</html> -->
+
+

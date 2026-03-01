@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>var,let-> do  declaration no need of initialization</title>
+   <!-- const-> initialization is mandatory -->
+</head>
+<body>
+
+    <script>
+
+ //  we can declare a variable with out initializing , we get undefined as output. later we can also update the value
+        var a;
+        console.log(a); //undefined
+
+
+//  we can declare a variable with out initializing , we get undefined as output. later we can also update the value
+        let b;
+        console.log(b);  //undefined
+        
+//  we cannot declare a variable with out initializing , we get undefined as output. later we can also update the value
+        // const c;❌
+
+        const c=true;
+        console.log(c);
+        
+
+
+        // programmmm (syntax error snippet)
+        console.log(a);
+        var a =10;
+        console.log(a);
+
+        let b1 =10;
+        console.log(b1);
+
+        // const d;     // -> error (initialization is mandatory)
+        // console.log(d);       // -> d is not defined
+      
+
+        
+        
+        
+    </script>
+    
+</body>
+</html>

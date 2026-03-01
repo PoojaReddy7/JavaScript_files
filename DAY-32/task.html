@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>ROCK-PAPER-SCISSOR</title>
+
+   <style>
+
+    #parent-container{
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+    }
+    .container
+    {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 50vh;
+        gap: 60px;
+        /* border: 2px solid; */
+    }
+
+    .pos{
+        position: relative;
+        height: 20vh;
+        width: 40vh;
+        border: 2px solid;
+    }
+    h1{
+        height: 100%;
+        width: 100%;
+        font-size: 5rem;
+    }
+
+    .btn{
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        padding: 10px;
+        font-size: 1.5rem;
+        border-radius: 10px;
+        margin: 10px;
+    }
+
+    .btn:hover{
+        background-color: rgb(195, 195, 107);
+        border: none;
+    }
+
+    #game{
+        height: 30vh;
+        width: 60vh;
+        /* border: 2px solid; */
+        margin: auto;
+        font-size: 3rem;
+        text-align: center;
+    }
+
+
+
+   </style>
+</head>
+
+<body>
+
+     <H1> HELLO FOLKS</H1>
+    <div id="parent-container">
+
+        <div class="container">
+
+        <div id="rock"  class="pos">
+            <h1>✊🏼</h1>
+            <button class="btn"   onclick="rock()">rock</button>
+        </div>
+
+        <div id="paper"  class="pos">
+            <h1>🤚🏼</h1>
+         <button class="btn"  onclick="paper()">paper</button>
+        </div>
+
+        <div id="scissor"  class="pos">
+          <h1>✂️</h1>
+         <button class="btn"  onclick="scissor()">scissor</button>
+        </div>
+            </div>
+
+
+<!-- random image generation -->
+            <div id="game">
+
+            </div>
+
+ </div>
+
+    
+    <script> 
+
+        var computer=['✊🏼' , '🤚🏼', '✂️']
+         var finalres=Math.floor(Math.random()*3)
+          var output=document.getElementById("game").textContent=computer[finalres];
+
+        function rock(){
+            var rock=document.getElementById("game").textContent='✊🏼';
+
+            if(rock==output){
+                 alert(`you : rock
+                    computer : rock
+                    Tie🤝
+                        `);
+                }
+
+          else if(output=='🤚🏼'){
+            alert(`you : rock
+                    computer : paper
+                    you won🥳 
+                        ` );
+                }
+
+             else{
+            alert(`you : rock
+                    computer : scissor
+                    you won🥳 
+                        ` );
+                 }
+
+        }
+
+        function paper(){
+            var paper= document.getElementById("game").textContent='🤚🏼';
+
+            if(paper==output){
+                 alert(`you : paper
+                    computer : paper
+                    Tie🤝
+                        `);
+                }
+
+          else if(output=='✊🏼'){
+            alert(`you : paper
+                    computer : rock
+                    computer won🥳 
+                        ` );
+                 }
+
+             else{
+            alert(`you : paper
+                    computer : scissor
+                    computer won🥳 
+                        ` );
+                }
+        }
+
+        function scissor(){
+            var scissor=document.getElementById("game").textContent='✂️';
+            if(scissor==output){
+                alert(`you : scissor
+                    computer : scissor
+                    Tie🤝
+                        `);
+             }
+
+          else if(output=='🤚🏼'){
+            alert(`you : scissor
+                    computer : paper
+                    you won🥳 
+                        ` );
+                }
+
+             else{
+            alert(`you : scissor
+                    computer : rock
+                    computer won🥳 
+                        ` );
+                }
+        }
+   
+
+    </script>
+</body>
+</html>

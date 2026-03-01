@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Using await in api fetching</title>
+   <!-- await is synchronous -->
+</head>
+
+<body>
+    <script>
+
+// fetch api using then
+      //  let api=  fetch("https://api.github.com/users")
+      //  console.log(api);
+
+      //   api.then((res)=>res.json()).then(data=>{
+      //       // console.log(data);
+      //     data.map(user=>console.log(user.login));    
+      //   });
+
+
+
+//   fetch api using await
+      async function fetchApi(){
+        let api= await fetch("https://api.github.com/users");
+        let data= await api.json();
+         //  console.log(data);
+        data.map(user=>console.log(user.login));
+      }
+      fetchApi();
+
+
+
+// self invoking function
+      (async function(){
+        let api= await fetch("https://api.github.com/users");
+        let data= await api.json();
+          console.log(data);
+      //   let  filteredData=data.filter(org=>org.type==="Organization");
+      //       console.log(filteredData);
+      })();
+
+
+      
+// Example3
+     (async  function f(){
+        let data =await (await fetch("https://api.github.com/users")).json();
+        console.log(data);
+      })();
+       
+    </script>
+</body>
+</html>

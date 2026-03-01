@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Start and Stop a number in browser</title>
+</head>
+<body>
+
+     <h1 id="timer"> </h1>
+    <button onclick="start()"> Start </button>
+    <button onclick="stop()"> Stop </button>
+
+    <script>
+        var count = 0;
+        var timer = document.getElementById('timer'); // put zero in brower through js
+        timer.textContent = count;
+
+
+        var intervalReference;
+        var start= () =>{                              //wrap it inside a function
+             intervalReference=setInterval(() => {
+                 timer.textContent=count++;
+                },1000)
+            };
+
+        
+         var stop = () => clearInterval(intervalReference);
+
+</script> 
+
+</body>
+</html>
+
+        <!-- // function start() {
+        //     setInterval(() => {
+        //         timer.textContent = count++;
+        //     }, 1000);
+        // } -->

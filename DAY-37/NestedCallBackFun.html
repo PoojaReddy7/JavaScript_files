@@ -1,0 +1,55 @@
+<!-- using arrow function -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Nested Callback Functions</title>
+</head>
+<body>
+    <h2>Tea Making with Nested Callbacks</h2>
+    <script>
+        // Each step takes a callback (cb) and calls it after finishing
+        function step1(cb) {
+            console.log("1. Light the stove");
+            cb();
+        }
+
+        function step2(cb) {
+            console.log("2. Take a bowl and pour milk");
+            cb();
+        }
+
+        function step3(cb) {
+            console.log("3. Boil milk and add tea powder");
+            cb();
+        }
+
+        function step4(cb) {
+            console.log("4. Strain the tea into a cup");
+            cb();
+        }
+
+        function step5(cb) {
+            console.log("5. Add sugar and enjoy your tea");
+            cb();
+        }
+
+// Nested callbacks (callback hell)
+        step1(() => {            // for this function we are passing an argument and calling it inside the function
+            step2(() => {
+                step3(() => {
+                    step4(() => {
+                        step5(() => {
+                            console.log("Tea is ready!");
+                        });
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+<!-- synchronous & asynchronous -->
+
+
+
+

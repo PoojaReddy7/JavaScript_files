@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Throws ERROR</title>
+</head>
+<body>
+    
+    <script>
+        let x ={
+            "a" : 50,
+            "b" : 150,
+            "c" : 250,
+        }
+    
+    console.log(JSON.parse(x));      //throws error because parse accept JSON object not JS object
+    //So, we need to stringify first then parse it.
+    // JSON.stringify(x) -> converts JS object in to JSON object
+        
+    </script>
+</body>
+</html>
+

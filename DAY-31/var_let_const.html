@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>See the scope in console by using debug pointer</title>
+    <!-- we can also create a scope -->
+</head>
+<body>
+    <script>
+        //  var a =10;        //var: global scope 
+        //  let b = 28;
+        //  const c =30;              // let& const : script scope
+
+
+        {
+            var a=10;
+            console.log(a);     //global scope  
+        }
+        console.log(a);
+        
+
+        {
+            let b=20;
+            console.log(b);     //block scope 
+        }
+        // console.log(b);  //error in console cuz of accessing outside the block.
+
+        {
+            const c=30;
+            console.log(c);     //block scope            
+        }
+        // console.log(c);  //error in console
+
+
+
+    </script>
+</body>
+</html>

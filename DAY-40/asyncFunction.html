@@ -1,0 +1,40 @@
+<!-- async returns promise -->
+<!DOCTYPE html>
+<html>
+<head>
+     <title>async function</title>
+</head>
+<body>
+    <script>
+
+// General Function
+        function demo(){
+            return "I am general function"  
+         }
+        console.log(demo());
+
+
+
+// async function
+//    -> return type of async function is "promise"
+        async function name() {
+            return "I am async function"
+        }
+        console.log(name());
+        name().then(res=> console.log(res));  // to print the output in console
+     
+        
+
+// // async function  -> using arrow functiom
+
+        let p = async () => {
+            return "I am async function using arrow function"
+        }
+        console.log(p);
+        p().then(res => console.log(res));  // to print the output in console
+             
+        
+
+    </script>
+</body>
+</html>

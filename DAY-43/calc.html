@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+</head>
+<body>
+<!-- target: points towards which element that even has been occured -->
+    <input type="text" id="data" readonly>
+    <table border cellspacing="3"  cellpadding="5" >
+
+        <Num
+            <td colspan="2" onclick="ClickIt()" >CE</td>
+            <td onclick="ClickNum('*')">*</td>
+            <td onclick="ClickNum('/')">/</td>
+        </tr>
+        <tr>
+            <td onclick="ClickNum('7')">7</td>
+            <td onclick="ClickNum('8')">8</td>
+            <td onclick="ClickNum('9')">9</td>
+            <td onclick="ClickSub('-')">-</td>
+        </tr>
+        <tr>
+            <td onclick="ClickNum('4')">4</td>
+            <td onclick="ClickNum('5')">5</td>
+            <td onclick="ClickNum('6')">6</td>
+            <td onclick="ClickNum('+')">+</td>
+        </tr>
+        <tr>
+            <td onclick="ClickNum('1')">1</td>
+            <td onclick="ClickNum('2')">2</td>
+            <td onclick="ClickNum('3')">3</td>
+            <td rowspan="2" onclick="Equal()"> = </td>
+        </tr>
+        <tr>
+            <td onclick="ClickNum('0')">0</td>
+            <td onclick="ClickNum('.')">.</td>
+            <td onclick="ClickNum('%')">%</td>
+        </tr>
+    </table>
+    
+
+    <script>
+        let data = document.getElementById("data")
+
+        ClickIt = () => {
+             text = ""; 
+             data.value = "";    //
+        }
+
+        let text="";
+       function ClickNum(val){
+            text = text + val;
+            data.value= text;
+       }
+       
+
+
+    </script>
+</body>
+</html>

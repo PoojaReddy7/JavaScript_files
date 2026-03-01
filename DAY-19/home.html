@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Light & Dark Mode</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+        *{
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+<body>
+    <button onclick="toggle()" id="btn">Dark Mode</button>
+    <p id="date">Date</p>
+    <p id="time">Time</p>
+    <script>
+       var res=true;
+       function toggle(){
+           var button=document.getElementById("btn");
+           if(res==true){
+             document.body.style.backgroundColor="black";
+             document.body.style.color="white";
+             button.textContent="Light Mode";
+             res=false;
+           }
+           else{
+            document.body.style.backgroundColor="white";
+            document.body.style.color="black";
+            button.textContent="Dark Mode";
+            res=true;
+           }
+       }
+       var date=new Date();
+       todayDate=document.getElementById("date");
+       todayDate.textContent=date.toDateString();
+       todayTime=document.getElementById("time");
+       todayTime.textContent=date.toLocaleTimeString();
+    </script>
+</body>
+</html>

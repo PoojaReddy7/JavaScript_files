@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        const cart = [50, 120, 300, 80];
+
+const expensiveItems = cart.filter(price => price > 100);
+
+console.log(expensiveItems);
+
+// example-2
+const emails = ["pooja@gmail.com", "", "ravi@yahoo.com"];
+const validEmails = emails.filter(email => email !== "");
+console.log(validEmails);
+
+// example-3
+const marks = [35, 60, 20, 85];
+const passed = marks.filter(mark => mark >= 40);
+console.log(passed);
+
+// example4
+const users = [
+  { name: "Pooja", active: true },
+  { name: "Ravi", active: false },
+  { name: "Sneha", active: true }
+];
+
+const activeUsers = users.filter(user => user.active);
+
+console.log(activeUsers);
+
+// example-5
+const inventory = [
+  { item: "Laptop", stock: 5 },
+  { item: "Phone", stock: 0 },
+  { item: "Tablet", stock: 3 }
+];
+
+const available = inventory.filter(product => product.stock > 0);
+
+console.log(available);
+    </script>
+</body>
+</html>

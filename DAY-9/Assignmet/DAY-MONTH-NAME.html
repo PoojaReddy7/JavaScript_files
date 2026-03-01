@@ -1,0 +1,42 @@
+<!-- WAP TO PRINT DAY NAME & MONTH NAME. -->
+ <!--  INSTEAD OF 1 JANUARY SHOULD BE PRINTED -->
+  <!-- INSTEAD OF 3 THURSDAY SHOULD BE PRINTED -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DAY NAME, MONTH NAME</title>
+</head>
+<body>
+    
+    <script>
+
+        let date=new Date("2023-06-16");  //THURSDAY, JUNE
+
+        let dayNames=["SUNDAY","MONDAY","TUESDAY","WEDNESDAY","THURSDAY","FRIDAY","SATURDAY"];
+        let monthNames=["JANUARY","FEBRUARY","MARCH","APRIL","MAY","JUNE","JULY","AUGUST","SEPTEMBER","OCTOBER","NOVEMBER","DECEMBER"];
+
+        let dayIndex=date.getDay();   //0-6
+        let monthIndex=date.getMonth();  //0-11
+
+        console.log("Day Name: "+dayNames[dayIndex]);
+        console.log("Month Name: "+monthNames[monthIndex]);
+    </script>
+
+        <!-- EVEN MORE SIMPLE Approach
+        <script>
+
+            let date=new Date("2023-06-15");  //THURSDAY, JUNE
+
+            let dayIndex=date.toLocaleString("default",{weekday:"long"});
+            let monthIndex=date.toLocaleString("default",{month:"long"});
+
+            console.log("Day Name: "+dayIndex);
+            console.log("Month Name: "+monthIndex);
+        </script> -->
+
+
+        <!-- wt is date method -->
+
+</body>
+</html>

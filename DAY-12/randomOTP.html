@@ -1,0 +1,34 @@
+<!-- 4 digit random OTP generation -->
+
+<!DOCTYPE html>
+<html>
+<head>
+   <title>RANDOM OTP</title>
+</head>
+<body>
+    <script>
+
+        // var opt= Math.random();  // generates random value between 0.0 to 0.9999999
+        // console.log(opt);
+
+        var otp;
+        var sum="";
+    for(var i=1;i<=4;i++){
+        otp=Math.random();  // generates random value between 0.0 to 0.9999999
+        sum=sum+Math.floor(otp*10);
+    }
+    console.log(sum);
+    
+
+
+    var s="";
+        for(var i=0; i<4; i++){
+            s=s+(Math.floor(Math.random()*10));
+        }
+        console.log(s);
+        
+
+
+    </script>
+</body>
+</html>

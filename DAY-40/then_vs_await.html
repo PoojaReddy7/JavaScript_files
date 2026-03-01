@@ -1,0 +1,29 @@
+<!-- async -> no matter of waiting it will executes next line(non blocking) -->
+ <!-- To handle promise in a better way ,use await  -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let pr = new  Promise(resolve => {
+          setTimeout(()=>resolve("successfull"),5000);
+        });
+
+        // making our js from async to synchronous
+        async function demo1(){
+            // pr.then(res=>console.log(res))
+            // console.log("Siri");   //asynchronous
+
+            let result = await pr;   //synchronous  (block ur code)
+                console.log(result);
+                console.log("🤞🏼🤝");
+         }
+
+ demo1();
+        
+    </script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!-- rgb(255,255,255) ->random() -->
+ <!-- //generate random backgroundColor(gradients) using function, when u click the button -->
+
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Random Background Color Genetation</title>
+</head>
+<body>
+    <button> click</button>
+    <button onclick = "color()" >Click Here To Change</button> 
+    <button onclick = "gradient()" >linear gradient Change</button> 
+    <script>
+        
+        function color(){
+            var red = Math.floor(Math.random() * 256);  //*256 is for 0-255
+            var green = Math.floor(Math.random() * 256); //floor is for rounding off the decimal value
+            var blue = Math.floor(Math.random() * 256);
+            var bgColor = "rgb(" + red + "," + green + "," + blue + ")";
+            document.body.style.backgroundColor = bgColor;
+        }
+
+    //linear gradient
+    function gradient(){
+            var red1 = Math.floor(Math.random() * 256);
+            var green1 = Math.floor(Math.random() * 256);
+            var blue1 = Math.floor(Math.random() * 256);
+            var red2 = Math.floor(Math.random() * 256);
+            var green2 = Math.floor(Math.random() * 256);
+            var blue2 = Math.floor(Math.random() * 256);
+             var red3 = Math.floor(Math.random() * 256);
+            var green3 = Math.floor(Math.random() * 256);
+            var blue3 = Math.floor(Math.random() * 256);
+            
+        var gradientColor = "linear-gradient(to left,                                       rgb(" + red1 + "," + green1 + "," + blue1 +"),                                                                              rgb(" + red2 + "," + green2 + "," + blue2 + "),                                   rgb(" + red3 + "," + green3 + "," + blue3 + "))";
+
+            document.body.style.background = gradientColor;
+    }
+
+    </script>
+</body>
+</html>
+

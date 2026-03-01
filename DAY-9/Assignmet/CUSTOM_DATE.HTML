@@ -1,0 +1,21 @@
+<!-- WAP TO CUSTOM A DATE FORMAT DD-MM-YYYY  BY USING INBUILT METHODS-->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CUSTOM DATE FORMAT</title>
+</head>
+<body>
+    
+    <script>
+        let date=new Date("2023-06-15");  //THURSDAY, JUNE
+
+        let day=date.getDate();   //15
+        let month=date.getMonth()+1;  //6
+        let year=date.getFullYear();  //2023
+
+        let customDate=day+"-"+month+"-"+year;
+        console.log("Custom Date Format DD-MM-YYYY: "+customDate);
+    </script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Nested Shallow Copy </title>
+</head>
+<body>
+    <h1>Shallow Copy:</h1>
+        <h3> Top-level primitive values are copied and independent</h3>
+        <p>Spread operator is used.</p>
+        <h4>Top-level primitive values are copied and independent (so they can be modified without affecting the copy).
+• 	Nested non-primitive values (objects/arrays) are copied by reference, so changes affect both the original and the copy.</h4>
+    <script>
+
+        let obj ={
+            a : 10,
+            b : 20,
+            c : 30,
+
+         course: {
+            frontend:"react",
+            backend:"java"
+         }
+        }
+
+        console.log(obj);    
+
+        let copy ={...obj};           //spread operator  
+        console.log(copy);         //value->shallow copy     , copied values of top layer only 
+
+        
+        obj.a=100    //no change
+        obj.b=200    //no change
+        obj.course.backend = "database";    //change in copy & original 
+        obj.course.frontend = "angular";     //change
+        console.log(copy);   //{a: 10, b: 20, c: 30, course: {frontend: 'angular', backend: 'java'}}
+        //frontend is changed in copy variable because course is a nested object , so the reference is copied not the value (non-primitive)    The word frontend is copied , not the value react.
+    </script>
+
+
+
+</body>
+</html>

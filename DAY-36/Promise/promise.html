@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>promise</title>
+</head>
+<body>
+    <h1 id="msg">pending</h1>
+    
+    <script>
+      let pr=new Promise((resolve,reject)=>{
+        // resolve("promise was successfully resolved")  //fullfilled
+        reject("promise was failed") ;            //state-> rejected
+      })
+    console.log(pr);  //returns the promise object
+     /* [[Prototype]]: Promise
+     [[PromiseState]]: "pending"
+     [[PromiseResult]]: undefined*/  
+//---------------------------------------------------------------------
+         let msg=document.getElementById("msg")
+           let ecart=new Promise((resolve,reject)=>{
+            let status="failed"  //success /failed 
+            if(status==="success"){
+              resolve("order was successfully delivered");
+                  msg.textContent="order was successfully delivered"
+              }
+            else if(status==="failed"){
+              reject("order was failed to delivered")
+                msg.textContent="order was successfully failed"      
+              }
+           })
+            console.log(ecart);
+//--------------------try and catch---------------------------
+             ecart.then(res=> console.log(res))
+              ecart.catch(err=>console.log(err) )
+
+    </script>
+</body>
+</html>

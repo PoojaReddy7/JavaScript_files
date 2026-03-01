@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SPLICE</title>
+</head>
+<body>
+    <script>
+        // ------------splice--------------
+// add, delete, update
+// using splice method we can "modify" the original array
+// syntax: splice(1st Index,  delete,  added)
+// make mutable using splice
+
+
+let data = [10,20,30,40,50]
+
+console.log(data);       //[ 10, 20, 30, 40, 50 ]
+
+let removedValues= data.splice(0,3)      //3 is delete count here
+console.log(removedValues);     //[ 10, 20, 30 ]
+
+console.log(data);       //[ 40, 50 ]
+
+
+
+//------------------ Example-2------------------
+let arr =[50,60,70,80,90]
+console.log(arr.splice(0));    //[ 50, 60, 70 ,80, 90]   
+console.log(arr);    //[]
+ 
+
+
+// ---------------- Example-3---------------
+// add
+let arr1=[100,200,300,400,500]
+
+    let add1 =arr1.splice(1,0,"hi");        //[100, 'hi', 200, 300, 400, 500]
+    console.log(arr1);
+
+    let add2 =arr1.splice(6,0,"hi","hello", "bujji");      
+    console.log(arr1);      // // [100, 'hi', 200, 300, 400, 500, 'hi', 'hello', 'bujji']
+
+
+    // delete
+    let del =arr1.splice(2,3);  //200,300,400 will be deleted
+    console.log(arr1);           // [100, 'hi', 500, 'hi', 'hello', 'bujji']
+
+
+    </script>
+
+  </body>
+</html>

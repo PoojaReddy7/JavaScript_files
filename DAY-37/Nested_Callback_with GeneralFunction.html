@@ -1,0 +1,49 @@
+<!-- In order to overcome the disadvantages of callback functions we are gng to use promises 
+ Disadv: call back hell
+         inversion of controll
+We prefer vertical code (that is done in promise).
+we will see horizontal code in callback.
+-->
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Nested call back with general fuction</title>
+</head>
+<body>
+    <h1>using function keyword</h1>
+
+    <script>
+        function teaMaking(fun){
+            console.log("Start making tea"); 
+            fun();
+        }
+
+         function addWater(fun){
+            console.log("Add some milk into bowl");
+            fun() 
+        }
+
+         function Boling(fun){
+            console.log("Boil for some time"); 
+            fun();
+        }
+
+         function Serving(fun){
+            console.log("Add sugar as per your taste and enjoy your tea"); 
+            fun();
+        }
+
+        teaMaking(function(){         // for this function we are passing an argument and calling it inside the function
+            addWater(function(){
+                Boling(function(){
+                    Serving(function(){
+                        console.log("Tea is ready");
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>

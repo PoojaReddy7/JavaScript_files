@@ -1,0 +1,54 @@
+<!-- WAP TO COUNT HOW MANY TIMES A WORD APPEARES IN A SENTENCE -->
+
+<!DOCTYPE html>
+<html >
+<head>
+   <title>SPLIT() , REPLACE() , REPLACEALL()</title>
+</head>
+<body>
+    <SCRIPT>
+
+        var sentence="This is a book. It is good. It is new."
+        // console.log(sentence.split(" "))
+
+        // var word="is";
+        // console.log(word);
+
+        // var words=sentence.split(" ");
+        // console.log(words);
+
+        // var count=0;
+        // for(var i=0; i<words.length; i++){
+        //     if(words[i]===word){
+        //         count++;
+        //     }
+        // }
+        // console.log("The word '"+word+"' appears "+count+" times in the sentence.");
+        console.log("The word 'is' appears " + sentence.split("is").length-1 + " times in the sentence.");
+        console.log(sentence.split(" is ").length-1);
+        console.log(sentence.split(" It ").length-1);
+
+
+        //===================REPLACE() METHOD=================
+        var s= "Welcome to Java Script. JavaScript is fun.";
+        var newSentence=s.replace("is","was");
+        console.log(newSentence); //`Welcome to Java Script. JavaScript was fun.
+
+
+        //===================REPLACEALL() METHOD=================
+        var s1= "Welcome to Java Script. JavaScript is fun. Learning is good.";
+        var newSentence1=s1.replaceAll("is","was");
+        console.log(newSentence1); //`Welcome to Java Script. JavaScript was fun. Learning was good.
+
+
+        // diffrence between REPLACE() and REPLACEALL()
+        var s2= "This is my pen. This is your pen.";
+        var newSentence2=s2.replace("is","was");
+        console.log(newSentence2); //This was my pen. This is your pen.
+
+        var newSentence3=s2.replaceAll("is","was");
+        console.log(newSentence3); //This was my pen. This was your pen.
+        
+    </SCRIPT>
+</body>
+</html>

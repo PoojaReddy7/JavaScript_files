@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>let & const prevents bugs.</title>
+</head>
+<body>
+    
+    <script>
+         // var❌       let/const✅
+        if(true){
+            var ename ="deepa";
+            console.log(ename);    //deepa
+            
+        }
+        console.log(ename);   //deepa
+        
+
+        
+         if(true){
+            let id =21;
+            console.log(id);    //deepa
+            
+        }
+        // console.log(id);   //error     ( we cannot access outside the block)
+
+
+
+         if(true){
+            const age =25;
+            console.log(age);    //deepa
+            
+        }
+        // console.log(age);   //error     ( we cannot access outside the block)
+        
+ 
+
+// looping
+        for(var i=0; i<5; i++){
+            console.log(i);
+        }
+        console.log(i);       //last updated value is 5 here
+
+
+        for(let j=0; j<5; j++){
+            console.log(j);
+        }
+        // console.log(j);       //error
+
+
+        
+         for(let k=0; k<5; k++){
+            console.log(k);
+        }
+        // console.log(k);       //error
+        
+
+
+    </script>
+</body>
+</html>

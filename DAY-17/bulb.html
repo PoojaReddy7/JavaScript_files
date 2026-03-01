@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>BULB ON OF USING FUNCTION</title>
+</head>
+<body>
+    
+    <button onclick="bulbOn()"> ON  </button>
+    <button onclick="bulbOff()"> OFF</button>
+    <img id="bulb" src="https://www.w3schools.com/js/pic_bulboff.gif" alt=" on">
+
+    <script>
+    var bulb = document.getElementById("bulb")
+    function bulbOn(){
+        bulb.src="https://www.w3schools.com/js/pic_bulbon.gif";
+        bulb.alt="onJs";
+    }
+
+     function bulbOff(){
+        bulb.src="https://www.w3schools.com/js/pic_bulboff.gif";
+        bulb.alt="offJs";
+    }
+    </script>
+
+
+
+
+
+<!-- <button onclick="OnBulb()"> on </button>
+
+<img id="demo" src="../PRACTISE/bulb/off.webp" alt=" off">
+
+<button onclick="OffBulb()"> off</button>
+
+
+<script>
+    function OnBulb(){
+        document.getElementById('demo').src='../PRACTISE/bulb/on.webp';
+        document.getElementById('demo').alt="onjs";
+    }
+
+    function OffBulb(){
+        document.getElementById('demo').src='../PRACTISE/bulb/off.webp';
+       document.getElementById('demo').alt="offjs";
+    }
+</script> -->
+
+
+
+</body>
+</html>

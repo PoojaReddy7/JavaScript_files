@@ -1,0 +1,35 @@
+<!--      ----------------- SCOPE ----------------------      
+  1. LOCAL SCOPE
+  2. GLOBAL SCOPE
+ -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>LOCAL & GLOBAL SCOPE</title>
+</head>
+<body>
+    
+
+    <script>
+        var a =10; // has a global scope
+
+        function fun(sum1,sum2){  //sum1 & sum2 are having local scope
+            console.log(a);  //10
+            var x=null;
+            console.log(x);   //null
+            console.log(sum1);   // 90
+            console.log(sum2);   // -40
+        }
+
+        console.log(a);  //10
+        fun(90,-40);  //function call
+
+    /*
+        console.log(x);    //error -> x is not defined
+        console.log(sum1); //error
+        console.log(sum2); //error
+    */
+    </script>
+</body>
+</html>

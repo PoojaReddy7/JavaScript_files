@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>using property</title>
+</head>
+
+<style>
+    #basket{
+        height: 200px;
+        width: 200px;
+        border: 1px solid black;
+    }
+</style>
+
+<body>
+    <h1 id="basket"></h1>
+    
+    <script>
+       let basket =document.getElementById("basket");
+        basket.onclick=function(){
+            basket.style.background="red"
+            basket.style.transform="scale(1.4)"
+        }
+        let color=document.getElementById("color");
+            color.ondblclick=function(){
+            color.style.background="orange"
+            color.style.color="white"
+        }
+
+       // window.addEventListener("keyleft",(event)=>)
+        // window.addEventListener("keypress",(event)=>{
+        //      console.log(event.key);
+        //    if(event.key==="Enter"){
+        //     document.body.style.background="red"
+        //    }
+        // });
+   
+
+
+    </script>
+</body>
+</html>

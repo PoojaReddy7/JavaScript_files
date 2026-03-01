@@ -1,0 +1,64 @@
+ <!-- 15 examples combining all array iteration methods -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <!-- forEach()  -->
+     
+    <script>
+
+// EXAMPLE-1
+        const names = ["Pooja", "Ravi", "Sneha", "Arjun"];
+
+              names.forEach(name => {
+              console.log(`Hello, ${name}!`);
+        });
+
+
+// EXAMPLE-2
+        const cart = [120, 250, 75, 30];
+            let total = 0;
+            cart.forEach(price => {
+                total += price;
+              });
+
+            console.log(`Total bill: ₹${total}`);
+
+
+// EXAMPLE-3  
+            const inputs = ["pooja@example.com", "", "Hyderabad"];
+            inputs.forEach((input, index) => {
+            if (input === "") {
+                 console.log(`Field ${index + 1} is empty!`);
+                }
+             });
+
+
+// EXAMPLE-4
+             const urls = ["https://google.com", "https://naukri.com", "https://virtusa.com"];
+                urls.forEach(url => {
+                const link = document.createElement("a");
+                link.href = url;
+                link.textContent = url;
+               document.body.appendChild(link);
+             });
+
+
+// EXAMPLE-5
+             const inventory = [
+                                    { item: "Laptop", stock: 5 },
+                                    { item: "Phone", stock: 0 },
+                                    { item: "Tablet", stock: 3 }
+                               ];
+                    inventory.forEach(product => {
+                        if (product.stock === 0) {
+                            console.log(`${product.item} is out of stock!`);
+                        }
+                    });
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration</title>
+
+    <style>
+          #text{
+           padding: 10px;
+           margin: 20px;
+            height: 30px;
+            width: 20%;
+            font-size: 1.2rem;
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome to reg page</h1>
+    <form action="">
+        <input type="text" placeholder="username"  id="textField"  required>
+        <br><br>
+        <input type="password" placeholder="password"  id="passwordField"  required>
+        <br><br>
+
+        <input type="Reenter password" placeholder="reEnter-password"  id="reEnterPasswordField"  required>
+        <br><br>
+
+        <!-- message -->
+         <div id="text">
+            <p id="msg"> </p>
+         </div>
+
+        <button onclick="register()" > Submit</button>
+        <button onclick="cancel()" > Cancel</button>
+        
+    </form>
+
+    <script>
+        let register=()=>{
+            let textField=document.getElementById("textField").value;
+            let passwordField=document.getElementById("passwordField").value;
+            let reEnterPasswordField=document.getElementById("reEnterPasswordField").value;
+            console.log(textField);
+            console.log(passwordField);
+            localStorage.setItem("username",textField)
+            localStorage.setItem("password",passwordField)
+            localStorage.setItem("reEnter_password",reEnterPasswordField)
+          
+
+            if(textField===""){
+                document.getElementById("msg").textContent="Enter Username";
+            }
+             else if(passwordField===""){
+                document.getElementById("msg").textContent="Enter Password";
+            }
+            else if(reEnterPasswordField===""){
+                document.getElementById("msg").textContent="reEnter Password";
+            }
+            else{
+                  alert("Registration was successfull..")
+            open("login.html")
+            }
+        }
+
+        var cancel=()=> {
+            alert("Visit Again☺️")
+        }
+              
+    </script>
+</body>
+</html>
+
+

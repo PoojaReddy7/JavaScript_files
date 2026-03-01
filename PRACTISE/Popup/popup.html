@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>POPUP</title>
+
+   <style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    #container {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+    }
+    #btn{
+        border-radius: 20px;
+        padding: 10px;
+    }
+    #popup{
+        height: 230px;
+        width: 300px;
+        text-align: center;
+        padding: 25px;
+        box-shadow: 0 0 5px rgba(0,0,0,0.5);
+        font-size: 20px;
+        position:absolute;
+        top: 0;
+        visibility: hidden;            /* hidden by default */
+    }
+
+    #popup img{
+        height: 80px;
+        width: 80px;
+        margin-top: -70px;
+        padding: 0px 0px 0px 0px;
+    }
+
+    #popup button{
+        padding: 10px;
+        border-radius: 20px;
+        margin-top: 20px;
+    }
+   </style>
+</head>
+
+<body>
+
+    <div id="container">
+        <button  id="btn">SUBMIT</button>
+        <div id="popup">
+            <img src="./404-tick.png" alt="">
+            <h2>Thank You!.</h2>
+            <p>Your details has been successfully submitted. Thanks!.</p>
+            <button onclick="fun()" type="button" id="okbtn"> OK</button>
+        </div>
+    </div>
+
+
+    <script>
+        // let container= document.getElementById("container")
+        // container.style.background="red";
+
+       
+        let submitBtn= document.getElementById("btn");      // target button
+        let popup= document.getElementById("popup");
+        submitBtn.onclick= function(){
+            popup.style.transform="translate(-0%, 100%) ";
+            popup.style.visibility="visible";       // making popup visible
+            // popup.style.transition="0.2s ease-out"; 
+            submitBtn.style.visibility="hidden";   
+        }
+
+        let okBth = document.getElementById("okbtn")
+      function  fun(){
+        popup.style.visibility='hidden'
+        submitBtn.style.visibility="visible"
+        }
+
+
+    </script>
+    
+</body>
+</html>

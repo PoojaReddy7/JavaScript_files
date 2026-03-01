@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>API fetching Task1</title>
+</head>
+
+<body>
+
+    <script>
+        let API = fetch("https://fakestoreapi.com/products")
+        API.then((res) => res.json()).then((Products => {
+            console.log(Products);
+            console.log(Products.length);
+            
+            let Mendata = Products.filter(user => user.category === "men's clothing");
+            console.log(Mendata);
+
+            let womenData = Products.filter(user => user.category === "women's clothing")
+            console.log(womenData);
+
+           let TotalCount = Products.reduce((acc,val) => (acc+val.rating.count),0);
+            console.log(TotalCount);
+            //5736
+            
+        }));
+
+        API.catch((error) => console.log(error));
+    </script>
+</body>
+
+</html>

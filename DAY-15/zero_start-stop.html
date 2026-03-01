@@ -1,0 +1,31 @@
+<!-- clearInterval will stop the execution.
+  * to perform that operation we need to pass setInterval reference  -->
+
+<!-- u can start & stop the number in console -->
+
+  <!DOCTYPE html>
+<html>
+<head>
+    <title>START AND STOP THE NUMBER</title>
+</head>
+<body>
+    
+    <button onclick="inc()">Start</button>
+    <button onclick="dec()">Stop</button>
+
+    <script> 
+     var i=0  
+     var res;
+     
+        function inc() {
+             res=setInterval(()=> console.log(i++),1000);
+        }
+
+        function dec() {
+            clearInterval(res)
+        }
+
+    </script>
+
+</body>
+</html>

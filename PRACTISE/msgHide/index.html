@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>message</title>
+
+   <style>
+
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family:sans-serif
+    }
+
+    #container{
+        height: 50vh;
+        width: 90vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: 2px solid;
+        margin: 30vh  0vh  0vh  60vh;
+    }
+
+    button{
+        padding: 10px 20px;
+        font-size: 5r0px;
+        border-radius: 20px;
+        cursor: pointer;
+        background-color: rgb(25, 188, 25);
+        margin: 20vh;
+    }
+    #text{
+        display: none;
+        font-size: 20px;
+        font-weight: 500;
+    }
+    </style>
+
+</head>
+<body>
+
+    <div id="container">    
+        <button onclick="clickme()" id="btn">Show</button>
+        <p id="text">Lorem ipsum dolor sit. </p>
+    </div>
+  
+    <script>
+
+    function clickme(){
+       var cont = document.getElementById("container");
+       var msg = document.getElementById("text");
+           
+              if(msg.style.display==="none"){
+                  msg.style.display="block"
+                  btn.textContent="Hide"
+              }
+
+              else{
+                msg.style.display="none"
+                btn.textContent="Show"
+              }
+           } 
+    </script>
+</body>
+</html>

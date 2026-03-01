@@ -1,0 +1,430 @@
+/* ===== RESET & BASE STYLES ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", "Segoe UI Web (West European)", "Segoe UI",
+    -apple-system, BlinkMacSystemFont, "Roboto", "Helvetica Neue", sans-serif;
+  color: #323130;
+}
+
+/* ===== AZURE NAVBAR STYLES ===== */
+.azure-navbar {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e1dfdd;
+  padding: 50px;
+  /* position: sticky; */
+  top: 0;
+  height: 52px;
+  width: 100%;
+}
+
+.nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+  width: 100%;
+  /* position:static; */
+}
+
+/* LEFT SIDE STYLES */
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* increase the size of search icon */
+.nav-icon i {
+  font-size: 12rem;
+}
+
+/* Navigation Links */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.nav-link {
+  color: #323130;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: 400;
+  padding: 8px 12px;
+  border-radius: 4px;
+}
+
+.nav-link:hover {
+  background-color: #f3f2f1;
+  color: #323130;
+}
+
+/* RIGHT SIDE STYLES */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Azure Button */
+.azure-button {
+  background-color: #0078d4;
+  color: #ffffff;
+  border: none;
+  padding: 12px 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+  margin: 0 8px;
+}
+
+.azure-button:hover {
+  background-color: #106ebe;
+}
+
+/* Signin Link */
+.signin-btn {
+  color: #4a4b4b;
+  font-weight: 600;
+  font-size: 16px;
+  padding: 9px 12px;
+  background-color: transparent;
+}
+
+.signin-btn:hover {
+  background-color: #edebe9;
+}
+
+
+/* ===== MAIN CONTENT STYLES ===== */
+.main-container {
+  background-image: url("https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/120999-Azure-Linimtless-Innovation-Hero-Background-1600x580?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=1600&hei=666&qlt=100&fit=constrain");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: static;
+  padding: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100vh;
+  /* border: 2px solid; */
+}
+
+.container {
+  /* max-width: 1600px; */
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  width: 100%;
+  /* border: 2px solid; */
+}
+
+/* TEXT CONTENT STYLES - LEFT SIDE */
+/* .text-content{
+    border: 2px solid;
+} */
+.text-content h5 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #0078d4;
+  margin-bottom: 16px;
+  letter-spacing: 0.5px;
+}
+
+.text-content h1 {
+  font-size: 3.5rem;
+  font-weight: 600;
+  line-height: 1.1;
+  margin-bottom: 24px;
+  color: #323130;
+}
+
+.text-content p {
+  font-size: 1.25rem;
+  line-height: 1.6;
+  color: #484644;
+  margin-bottom: 32px;
+  max-width: 500px;
+}
+
+/* BUTTON STYLES */
+ .start-btn{
+  background-color: #0078d4;
+  color: #ffffff;
+  border: none;
+  padding: 20px;
+  font-size: 1.3rem;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-right: 16px;
+  margin-bottom: 12px;
+}
+
+.text-content .samebtn:hover {
+  background-color: #106ebe;
+}
+
+.text-content .Explore-btn {
+  background-color: transparent;
+  color: #0078d4;
+  border: 2px solid #0078d4;
+  padding: 12px 26px;
+  font-size: 1.35rem;
+  font-weight: 600;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-bottom: 12px;
+}
+
+.text-content .Explore-btn:hover {
+  background-color: #f3f2f1;
+}
+
+/* IMAGE CONTENT STYLES - RIGHT SIDE */
+/* .image-content{
+    border: 2px solid;
+} */
+
+.main-image {
+  position: static;
+  height: 450px;
+}
+
+
+/* ---------------second nav ------------------------ */
+.second-main-nav {
+  width: 100%;
+  border:1px solid #d3d2d2;
+  position: sticky;  
+  top: 0;
+  z-index: 1000;
+  background: #fff;
+  width: 100%;
+}
+
+.second-nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 50px;
+  height: 60px; 
+  width: 100%;
+}
+
+.sleft {
+  display: flex;
+  align-items: center;
+  height: 20px;
+  justify-self:center;
+  gap: 24px;   
+}
+
+.sleft a {
+  color: #323130;
+  text-decoration: none;
+  font-size: 1.3rem;
+  font-weight: 600;
+  padding: 8px 12px;
+  border-radius: 4px;  
+  color: #09497a;
+}
+
+.sleft a:hover {
+  background-color: #f3f2f1;
+  color: #323130;
+}
+
+.sright{
+    padding: 0px 40px 0px 0px;
+}
+
+.sright button {
+  background-color: #0078d4;
+  color: #ffffff;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1.3rem;
+  font-weight: 600;
+  border-radius: 14px;
+  cursor: pointer;
+}
+
+.sright button:hover {
+  background-color: #106ebe;
+}
+
+
+/* -------------------------- 3rd container -----------------------*/
+.third-container{
+    /* height: 100vh; */
+   background-image: url("https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/157600-FeaturedNews-Background-1600x826?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=1600&hei=826&qlt=100&fit=constrain") ;
+   background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  
+    padding: 90px 90px;
+    color: black;
+    width: 100%;
+    /* height: 100vh; */
+    /* border: 2px solid; */
+}
+
+.text{
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;  
+}
+
+.text p{
+  font-size: 1.3rem;
+}
+
+.text h1{
+  font-size: 3rem;
+}
+
+.cart-container{
+  display: flex;
+}
+
+.carts{
+  margin: 90px 20px 20px 20px;
+    padding: 20px;
+    height: 660px;
+    width: 650px;
+    border: 1px solid rgb(193, 192, 192);
+    border-radius: 10px;
+    position: relative;
+    /* overflow: hidden; */
+}
+
+.carts img{
+    object-fit: cover;
+    width: 100%;
+    height: 250px;
+    border-radius: 10px;
+    /* border: 4px solid; */
+}
+
+.cart-body{
+  padding: 10px;
+  font-size: 1.3rem;
+  display: flex;        
+  flex-direction: column; /*  for vertical items*/
+  gap: 20px;            
+}
+
+.button-container {
+  position: absolute;
+  bottom: 30px;
+  left: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  /* border: 1px solid; */
+}
+
+.button-explore{
+  border-radius: 10px;
+  width: 50px;
+  height: 50px;
+  background-color: rgb(0, 112, 212, 1);
+  border: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+}
+
+.button-text{
+  position: relative;
+  font-size: 1.5rem;
+  color:#09497a; 
+   margin: 0;
+}
+
+.button-explore svg {  
+  width: 20px;
+  height: 20px;
+}
+
+/* --------------- Fourth Container --------------------------- */
+.fourth-container{
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  width: 100%;
+  height: auto;
+  /* border: 2px solid; */
+}
+
+.five-btns{
+  display: flex;
+  gap: 3rem;
+  /* border: 2px solid; */
+}
+
+.five-btns button{
+  padding: 20px;
+  border-radius: 20px;
+  background-color: #dceaf3;
+  color: #09497a;
+  font-size: 1.5rem;
+}
+
+.fourth-body-container{
+  display: flex;
+  gap: 2rem;
+  height: 900px;
+  align-items: center;
+  /* border: 2px solid; */
+}
+
+.fourth-left{
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+  margin: 30px;
+  padding: 20px;
+  font-size: 1.5rem;  
+  height: auto;
+  /* border: 2px solid; */
+}
+
+.fourth-left h2{  
+  border-bottom: 1px solid;
+  padding: 2.5rem;
+}
+
+.fourth-left h2 i svg {
+  width: 2rem;   
+  height: 1.5rem; 
+}
+
+
+.fourth-right{
+  margin: 10px;
+  height: 550px;
+  width: 50%;
+  right: 2rem; 
+  /* border: 2px solid; */
+}
+
+.fourth-right img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+}

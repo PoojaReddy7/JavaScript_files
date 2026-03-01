@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>25 EXAMPLES ON ARRAY OBJECT USING MAP, FILTER METHOD</title>
+</head>
+<body>
+    
+
+    <script>
+        // 1. Students - get names
+let students = [
+  {name:"Alice", grade:85},
+  {name:"Bob", grade:72},
+  {name:"Charlie", grade:90}
+];
+console.log(students.map(s => s.name));
+console.log(students.filter(s => s.grade >= 80));
+console.log(students.filter(s => s.grade));   //gives all entire information
+console.log(students.map(s => s.grade));  // loops only the grades of the people
+
+
+// 2. Products - get prices
+let products = [
+  {title:"Laptop", price:800},
+  {title:"Phone", price:500},
+  {title:"Tablet", price:300}
+];
+console.log(products.map(p => p.price));
+console.log(products.filter(p => p.price < 600));
+
+
+// 3. Books - get titles
+let books = [
+  {title:"JS", pages:200},
+  {title:"React", pages:350},
+  {title:"Rough", pages:150}
+];
+console.log(books.map(b => b.title));
+console.log(books.filter(b => b.pages > 200));
+console.log(books.filter(b => b.title.length <= 4));
+
+
+// 4. Movies - get ratings
+let movies = [
+  {name:"harryPorter", rating:9},
+  {name:"Avatar", rating:7},
+  {name:"Titanic", rating:8}
+];
+console.log(movies.map(m => m.rating));
+console.log(movies.filter(m => m.rating >= 8));
+console.log(movies.filter(m => m.rating !== 7));
+
+
+// 5. Cars - get models
+let cars = [
+  {model:"benz", year:2020},
+  {model:"Audi", year:2018},
+  {model:"Tesla", year:2022}
+];
+console.log(cars.map(c => c.model));
+console.log(cars.filter(c => c.year > 2019));
+
+// 6. Cities - get populations
+let cities = [
+  {city:"Hyderabad", population:10000000},
+  {city:"Delhi", population:20000000},
+  {city:"Bengaluru", population:5000000}
+];
+console.log(cities.map(c => c.city));
+console.log(cities.filter(c => c.city.startsWith("D")));
+console.log(cities.filter(c => c.population > 8000000));
+
+// 7. Courses - get names
+let courses = [
+  {course:"JavaFullStack", duration:3},
+  {course:"PythonFullStack", duration:4},
+  {course:"DataScience", duration:2}
+];
+console.log(courses.map(c => c.course));
+console.log(courses.filter(c => c.duration >= 3));
+
+// 8. Employees - get IDs
+let employees = [
+  {name:"Raju", id:101},
+  {name:"Priya", id:102},
+  {name:"Sanju", id:103}
+];
+console.log(employees.map(e => e.id));
+console.log(employees.filter(e => e.id % 2 === 0));
+console.log(employees.filter(e => e.id > 101));
+
+// 9. Animals - get species
+let animals = [
+  {species:"Rabbit", age:5},
+  {species:"Cat", age:2},
+  {species:"Elephant", age:10}
+];
+console.log(animals.map(a => a.species));
+console.log(animals.filter(a => a.age > 3));
+
+// 10. Teachers - get subjects
+let teachers = [
+  {name:"Mr. Krishna", subject:"Biology"},
+  {name:"Ms. Rani", subject:"English"},
+  {name:"Ms. Shamala", subject:"Science"}
+];
+console.log(teachers.map(t => t.subject));
+console.log(teachers.filter(t => t.subject.includes("Bio")));
+console.log(teachers.filter(t => t.subject === "Math"));
+
+// 11. Players - get scores
+let players = [
+  {name:"Virat", score:120},
+  {name:"Rohit", score:80},
+  {name:"Shreyas", score:60}
+];
+console.log(players.map(p => p.score));
+console.log(players.filter(p => p.score >= 100));
+
+// 12. Customers - get names
+let customers = [
+  {name:"Gill", balance:5000},
+  {name:"Rahasya", balance:2000},
+  {name:"Kiran", balance:8000}
+];
+console.log(customers.map(c => c.name));
+console.log(customers.filter(c => c.balance === 2000));
+console.log(customers.filter(c => c.balance > 3000));
+
+// 13. Orders - get amounts
+let orders = [
+  {orderId:1, amount:250},
+  {orderId:2, amount:100},
+  {orderId:3, amount:400}
+];
+console.log(orders.map(o => o.amount));
+console.log(orders.filter(o => o.orderId % 2 !== 0));
+console.log(orders.filter(o => o.amount >= 200));
+
+// 14. Songs - get titles
+let songs = [
+  {title:"Song A", length:3},
+  {title:"Song B", length:5},
+  {title:"Song C", length:4}
+];
+console.log(songs.map(s => s.title));
+console.log(songs.filter(s => s.length > 3));
+
+// 15. Gadgets - get names
+let gadgets = [
+  {name:"Watch", price:200},
+  {name:"Headphones", price:100},
+  {name:"Camera", price:600}
+];
+console.log(gadgets.map(g => g.name));
+console.log(gadgets.filter(g => g.price >= 100 && g.price <= 500));
+console.log(gadgets.filter(g => g.price <= 200));
+
+// 16. Flights - get codes
+let flights = [
+  {code:"AI202", duration:2},
+  {code:"BA101", duration:8},
+  {code:"UA303", duration:5}
+];
+console.log(flights.map(f => f.code));
+console.log(flights.filter(f => f.duration === 5));
+console.log(flights.filter(f => f.duration > 4));
+
+// 17. Hospitals - get names
+let hospitals = [
+  {name:"Apollo", beds:500},
+  {name:"Care", beds:200},
+  {name:"Yashoda", beds:800}
+];
+console.log(hospitals.map(h => h.name));
+console.log(hospitals.filter(h => h.beds > 300));
+
+// 18. Shops - get items
+let shops = [
+  {item:"Shoes", stock:50},
+  {item:"Bags", stock:20},
+  {item:"Hats", stock:100}
+];
+console.log(shops.map(s => s.item));
+console.log(shops.filter(s => s.stock !== 20));
+console.log(shops.filter(s => s.stock >= 50));
+
+// 19. Colleges - get names
+let colleges = [
+  {name:"IIT", rank:1},
+  {name:"NIT", rank:10},
+  {name:"BITS", rank:5}
+];
+console.log(colleges.map(c => c.name));
+console.log(colleges.filter(c => c.rank <= 5));
+
+// 20. Restaurants - get cuisines
+let restaurants = [
+  {name:"Paradise", cuisine:"Biryani"},
+  {name:"Dominos", cuisine:"Pizza"},
+  {name:"KFC", cuisine:"Chicken"}
+];
+console.log(restaurants.map(r => r.cuisine));
+console.log(restaurants.filter(r => r.cuisine !== "Pizza"));
+console.log(restaurants.filter(r => r.cuisine === "Pizza"));
+
+// 21. Banks - get names
+let banks = [
+  {name:"SBI", branches:2000},
+  {name:"ICICI", branches:1000},
+  {name:"HDFC", branches:1500}
+];
+console.log(banks.map(b => b.name));
+console.log(banks.filter(b => b.branches > 1200));
+console.log(banks.filter(b => b.branches >= 1000 && b.branches <= 2000));
+
+
+// 22. Hotels - get stars
+let hotels = [
+  {name:"Taj", stars:5},
+  {name:"Oyo", stars:3},
+  {name:"Marriott", stars:4}
+];
+console.log(hotels.map(h => h.stars));
+console.log(hotels.filter(h => h.stars >= 4));
+
+// 23. Vehicles - get types
+let vehicles = [
+  {type:"Bike", wheels:2, fuel:"Petrol"},
+  {type:"Car", wheels:4, fuel:"Diesel"},
+  {type:"Van", wheels:6, fuel:"Electric"},
+  {type:"Scooter", wheels:2, fuel:"Electric"}
+];
+
+console.log(vehicles.map(v => v.type));
+console.log(vehicles.filter(v => v.wheels > 2));
+// Map to show type + fuel together
+console.log(vehicles.map(v => `${v.type} uses ${v.fuel}`));
+
+
+// 24. Foods - get calories
+let foods = [
+  {item:"Apple", calories:95},
+  {item:"Burger", calories:300},
+  {item:"Salad", calories:150}
+];
+console.log(foods.map(f => f.item));
+console.log(foods.filter(f => f.calories < 200));
+console.log(foods.map(f => `${f.item} has ${f.calories} calories`));
+
+
+// 25. Countries - get names
+let countries = [
+  {name:"India", population:1400000000},
+  {name:"USA", population:330000000},
+  {name:"Japan", population:125000000}
+];
+console.log(countries.map(c => c.name));
+console.log(countries.filter(c => c.population > 500000000));
+console.log(countries.map(c => `${c.name} has ${c.population}`));
+    </script>
+</body>
+</html>

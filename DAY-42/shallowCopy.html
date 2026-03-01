@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Shallow COPY</title>
+</head>
+<body>
+    <script>
+        let obj ={
+            a : 10,
+            b : 20,
+            c : 30
+        }
+        console.log(obj);    //{a: 10, b: 20, c: 30}
+
+        let copy =obj;              //reference
+        console.log(copy);    //{a: 10, b: 20, c: 30}
+
+        obj.a=100;
+        console.log(copy);    //{a: 100, b: 20, c: 30}
+
+        // the value is also updating in the copied variable but it is incorrect 
+        // copy means, wt ever we initially copied (let copy =obj) ,it should not be modified even though the value updates (obj.a=100).
+
+
+
+        // for that we use "spread operator" in JS to copy
+         let obj1 ={
+            x : 10,
+            y : 20,
+            z : 30
+        }
+        console.log(obj1);     // x: 10, y: 20, z: 30}
+
+        let copy1 ={...obj1};   //x: 10, y: 20, z: 30}        //value->shallow copy
+        console.log(copy1);
+
+        obj1.x=100;
+        console.log(copy1);   //x: 10, y: 20, z: 30}
+        
+        
+        
+    </script>
+</body>
+</html>

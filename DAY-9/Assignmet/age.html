@@ -1,0 +1,21 @@
+<!-- WAP TO PRINT AGE ACCORDING TO THE GIVEN DATE USING INBUILT METHODS -->
+ <!-- TAKE THE INPUT FROM USER -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>age</title>
+</head>
+<body>
+    <script>
+        let dobInput=prompt("Enter your date of birth (YYYY-MM-DD): ");
+        let dob=new Date(dobInput);
+
+        let today=new Date();
+
+        let age=today.getFullYear() - dob.getFullYear();
+
+        console.log("Your age is: "+age+" years");
+    </script>
+</body>
+</html>c

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Home</title>
+
+   <style>
+       body{
+           background-color: white;
+           color: black;
+       }
+       button{
+           padding: 10px;
+           margin: 10px;
+           border-radius: 5px;
+           border: 1px solid black;
+       }
+       button:hover{
+           cursor: pointer;
+           background-color: lightgray;
+           border: none;
+       }
+    </style>
+</head>
+<body>
+    <h1>Welcome to the home page</h1>
+    <button onclick="ToggleEvent()" id="btn">Light / Dark</button>
+    <h3 id="date">Today's date is: </h3>
+    <h3 id="time"> and today's time is:</h3>
+
+    <script>
+        let res= true;
+        function ToggleEvent(){
+            if(res){
+                document.body.style.backgroundColor="black"; 
+                document.body.style.color="white"; 
+                 btn.textContent="Light Mode";              
+                res=false;
+            }
+            else{
+                document.body.style.backgroundColor="white";
+                document.body.style.color="black";
+                 btn.textContent="Dark Mode";
+                res=true;
+            }
+        }
+
+        // Display current date and time
+         var date=new Date();
+       todayDate=document.getElementById("date");
+       todayDate.textContent=date.toDateString();
+       todayTime=document.getElementById("time");
+       todayTime.textContent=date.toLocaleTimeString();
+
+    </script>
+</body>
+</html>

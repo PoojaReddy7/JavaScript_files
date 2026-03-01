@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html >
+<head>
+    <title>OTP GENERATION</title>
+</head>
+<body>
+    <script>
+        var otp="";
+        for(var i=1;i<=4;i++){
+            var res=Math.floor(Math.random()*10);
+            otp=otp+res;
+        }
+        console.log("Your OTP is: "+otp);
+    </script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!-- SIMPLE CALCULATOR USING SWITCH CASE  -->
+<!-- The user input type is string  so use parsefloat in prompt statement -->
+
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Simple Clculator</title>
+   <script>
+        var a=parseFloat(prompt("Enter first number:"));
+        var b=parseFloat(prompt("Enter second number:"));
+        var operator=prompt("Enter operator (+, -, *, /, %):");
+        var res;
+
+        console.log(typeof(a));
+
+        switch(operator){
+            case '+':
+                 res=a + b;  
+                console.log("Result: " + res);
+                break;
+        
+            case '-':
+                     res=a - b;
+                    console.log("Result: "+res);
+                    break;
+            case '*':
+                    res= a * b;
+                console.log("Result: " + res);
+                break;
+            
+            case '/':
+                     res=a / b;
+                    console.log("Result: "+res);
+                    break;
+            default :
+                     res= a % b;
+                    console.log("Result: "+res);
+        }
+   </script>
+</head>
+<body>
+    
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Task1</title>
+</head>
+
+<body>
+
+    <Script>
+
+        let Fakestore = fetch("https://fakestoreapi.com/users")
+        console.log(Fakestore);
+
+        Fakestore.then(res => res.json()).then(user => {
+            console.log(user);
+            console.log(user.filter(data => data.address.city === "San Antonio" ||
+             data.address.city === "san Antonio"));
+            console.log(user.map(data => data.email))
+            console.log(user.map(res => res.address.geolocation.lat))
+            console.log(user.map(res => res.name.firstname));
+        });
+
+        // ---------------------------2----------------------------------------
+
+        let productsApi = fetch("https://fakestoreapi.com/products");
+        console.log(productsApi);
+
+        productsApi.then(res => res.json().then(data => {
+            console.log(data);
+
+            // 1. list all product titles
+            console.log(data.map(item => item.title));
+
+            // 2. products price > 50
+            console.log(data.filter(item => item.price > 50));
+
+            // 3. total price of all products
+            console.log(data.reduce((acc, val) => acc + val.price, 0));
+
+            // 4. sort products by price (ascending)
+            console.log([...data].sort((a, b) => a.price - b.price));
+        }));
+
+    </Script>
+</body>
+
+</html>

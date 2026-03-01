@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Function Hoisting</title>
+</head>
+<body>
+    <script>
+        console.log("Start");
+        console.log("Hello");
+        console.log("World");
+        //function declaration statement
+        //fds();  we can call function declaration statement anywhere either before the function execution or after the function execution 
+        function fds(){
+            console.log("fds called");   
+        }
+        fds();
+        //function expresssion
+        //fe();  we cannot call function expression before it's execution
+        var fe=function(){
+            console.log("fe called");     
+        }
+
+        console.log("Stop");
+    </script>
+</body>
+</html>

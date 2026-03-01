@@ -1,0 +1,33 @@
+ <!DOCTYPE html>
+<html>
+<head>
+    <title>NESTED FUNCTIONs</title>
+</head>
+<body>
+   <script>
+    // a call back inside a call back is called Nested call back function
+    //  5 call backs
+    function TeaMaking(){
+        console.log("Light the stove");
+        function fun2(){
+            console.log("Take a bowl and pour cup of milk");
+            function fun3(){
+                console.log("For some time boil the milk and add some tea powder to it.");
+                function fun4(){
+                    console.log("Strain the tea into a cup");
+                    function fun5(){
+                        console.log("Add sugar as per your taste and enjoy your tea.");
+                     }
+                    fun5();
+                 }
+                fun4();
+             }
+            fun3();
+         }
+        fun2();
+     }
+
+     TeaMaking();
+   </script> 
+</body>
+</html> 

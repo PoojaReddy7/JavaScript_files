@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>BG-COLOR</title>
+    <style>
+        div{
+            height: 400px;
+            width: 70%;
+            border: solid;
+        }
+    </style>
+</head>
+<body>
+   
+    <!-- div tag to create a box in output -->
+    <div id="random">     </div>
+
+    <button onClick="randomBgGenerator()"> CLICK ME</button>
+
+    <script>
+        
+
+        var randomBgGenerator = function(){
+            var rvalue=Math.floor(Math.random() * 255);
+            var gvalue=Math.floor(Math.random() * 255);
+            var bvalue=Math.floor(Math.random() * 255);
+
+            //  document.body.style.background = `rgb(${rValue}, ${gvalue}, ${bvalue})`;
+
+            document.getElementById("random").style.background = `rgb(${rvalue}, ${gvalue}, ${bvalue})`;
+            document.getElementById("random").style.border=none;
+        }
+    </script>
+</body>
+</html>

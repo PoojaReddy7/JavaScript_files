@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Extract</title>
+</head>
+<body>
+    
+<table border="1">
+    <thead id="table"></thead>
+    <tbody id="tbody"></tbody>
+</table>
+
+<script>
+var ponitsTable = [
+  {
+    "id": 1,
+    "team": "India",
+    "match": 5,
+    "w": 4,
+    "i": 1,
+    "nrr": "+1.25",
+    "pts": 8
+  },
+  {
+    "id": 2,
+    "team": "Australia",
+    "match": 5,
+    "w": 3,
+    "i": 2,
+    "nrr": "+0.85",
+    "pts": 6
+  },
+  {
+    "id": 3,
+    "team": "England",
+    "match": 5,
+    "w": 2,
+    "i": 3,
+    "nrr": "-0.15",
+    "pts": 4
+  },
+  {
+    "id": 4,
+    "team": "South Africa",
+    "match": 5,
+    "w": 1,
+    "i": 4,
+    "nrr": "-1.05",
+    "pts": 2
+  }
+];
+
+// Build table headers dynamically
+let tableElement = document.getElementById("table");
+let tableBody = document.getElementById("tbody");
+let tableHead = Object.keys(ponitsTable[0]); // safer than [3]
+console.log(tableHead);
+
+
+tableElement.innerHTML = "<tr>" + tableHead.map(res => `<th>${res}</th>`).join("") + "</tr>";
+
+// Build table rows
+ponitsTable.map(res => 
+  tableBody.innerHTML += `<tr>
+    <td>${res.id}</td>
+    <td>${res.team}</td>
+    <td>${res.match}</td>
+    <td>${res.w}</td>
+    <td>${res.i}</td>
+    <td>${res.nrr}</td>
+    <td>${res.pts}</td>
+  </tr>`
+);
+</script>
+
+</body>
+</html>

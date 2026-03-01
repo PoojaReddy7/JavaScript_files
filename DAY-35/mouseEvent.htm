@@ -1,0 +1,27 @@
+<!-- MouseEvents  -->
+<!DOCTYPE html>
+<html>
+<head>
+   <title>mouseEvents -> mouseover and mouseleave</title>
+</head>
+<body>
+
+    <button id="mouseEvent">Click Here to Change Background Color</button>
+
+
+    <script>
+
+        let mouseEvent = document.getElementById("mouseEvent");
+// mouseover event
+        mouseEvent.addEventListener("mouseover", () =>{                // when mouse is over the button 
+            document.body.style.backgroundColor = "yellow";
+        });
+        
+// mouseleave event
+        mouseEvent.addEventListener("mouseleave", () =>{             // when mouse leaves the button
+            document.body.style.backgroundColor = "lightpink";
+        });     
+
+    </script>
+</body>
+</html>

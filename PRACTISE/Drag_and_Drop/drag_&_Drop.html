@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Drag and Drop</title>
+
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        .container{
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+        }
+
+        #div1{
+            height: 400px;
+            width: 400px;
+            border: 2px dashed;
+            padding: 20px;
+             display: flex;
+             flex-direction: column;
+             gap: 20px;
+        }
+
+        #div2{
+            height: 400px;
+            width: 400px;
+            border: 2px dashed;
+             padding: 10px;
+        }
+
+        .c1{
+            height: 20px;
+            width: 100%;
+            border: 1px solid;
+            padding: 35px;
+        }
+    </style>
+</head>
+<body>
+    
+        <div class="container">
+
+            <!-- div1 -->
+                <div id="div1">
+                        <div class="c1"  id="one"  draggable="true"></div>
+                        <div class="c1"  id="two"  draggable="true"></div>
+                        <div class="c1"  id="three"  draggable="true"></div>
+                        <div class="c1"  id="four"  draggable="true"></div>
+                </div>
+
+            <!-- div2 -->
+                 <div id="div2"> </div>
+
+        </div>
+
+
+
+        <script>
+            // let left = document.getElementById("div1");
+            // let right = document.getElementById("div2");
+            // let boxes = document.getElementsByClassName("c1");
+
+            // one.onmouseout= function(){
+            //     one.style.transform= "translate(120%, 30%)";
+            // }
+            
+            // two.onmouseout = function(){               
+            //     two.style.transform= "translate(120%, 30%)";
+            // }
+            // three.onmouseout = function(){
+            //     three.style.transform= "translate(120%, 30%)";
+            // }
+            // four.onmouseout = function(){
+            //     four.style.transform= "translate(120%, 30%)";
+            // }
+
+        // Step 1: when dragging starts, remember the box id
+        one.ondragstart   = e => e.dataTransfer.setData("id", e.target.id);
+        two.ondragstart   = e => e.dataTransfer.setData("id", e.target.id);
+        three.ondragstart = e => e.dataTransfer.setData("id", e.target.id);
+        four.ondragstart  = e => e.dataTransfer.setData("id", e.target.id);
+
+        // Step 2: allow dropping into div2
+        div2.ondragover = e => e.preventDefault();
+        div2.ondrop = e => div2.appendChild(document.getElementById(e.dataTransfer.getData("id")));
+
+        // Step 3: also allow dropping back into div1
+        div1.ondragover = e => e.preventDefault();
+        div1.ondrop = e => div1.appendChild(document.getElementById(e.dataTransfer.getData("id")));
+    </script>
+
+
+</body>
+
+</html>

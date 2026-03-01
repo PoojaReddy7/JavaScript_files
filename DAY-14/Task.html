@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Change Time using setInterval</title>
+
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;            
+            background-color: black;
+        }
+
+        div{
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            height: 100vh;
+            align-items: center;
+        }
+        h1{
+            color: white;
+            
+        }
+
+    </style>
+</head>
+<body>
+
+    <div>
+        <h1 id="time"> </h1>
+    </div>
+
+    <script>
+        setInterval(() => {
+            var time= new Date();
+            document.getElementById("time").textContent =time.toLocaleTimeString();
+        },1000);
+
+    </script>
+</body>
+</html>
+
+
+
+	

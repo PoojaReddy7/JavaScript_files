@@ -1,0 +1,54 @@
+  <!-- LOCAL & SESSION STORAGE
+        localStorage ->stores the data with no expiration date
+        sessionStorage ->stores the data for one session (data is lost when the browser tab is closed)
+ 4 methods are common for the local storage & session storage
+        setItem()
+        getItem()
+        removeItem()
+        clear()
+        Both storages, store the data in the form of "key" & value pair
+        localStorage.setItem("key",value);  -->
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>LOCAL STORAGE</title>
+</head>
+<body>
+    <script>
+        console.log(window);
+        console.log(localStorage);
+        console.log(sessionStorage);
+      
+       //localStorage--->10mb
+       localStorage.setItem("EmpName","Pooja");
+       localStorage.setItem("EmpAge",21);
+       localStorage.setItem("EmpDesgn","Developer");
+       
+       //sessionStorage--->5mb
+       sessionStorage.setItem("EmpName","Pooja");
+       sessionStorage.setItem("EmpAge",22);
+       sessionStorage.setItem("EmpDesgn","Developer");
+       /*When we remove the data or clear session the items in the sessionStorage will be deleted  but remains as it is in localStorage means it is not removed*/
+
+       let EmployeeName=localStorage.getItem("EmpName");
+       console.log(EmployeeName);
+       document.write("The Employee Name from the table is:",EmployeeName+"<br>"+"<hr>");
+       document.writeln("The Employee Name from the table is:",EmployeeName+"<br>"+"<hr>");
+       document.writeln("The Employee Name from the table is:",EmployeeName+"<br>"+"<hr>");
+       
+       let EmployeeDesignation=sessionStorage.getItem("EmpDesgn");
+       console.log(EmployeeDesignation);
+       document.writeln("The Designation of the Employee from the table is:",EmployeeDesignation+"<br>"+"<hr>");
+
+       localStorage.removeItem("EmpAge");
+    
+       sessionStorage.removeItem("EmpDesgn");
+
+       localStorage.clear();
+
+       sessionStorage.clear();
+    </script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Higher Order</title>
+</head>
+<body>
+    
+    <script>
+        function a(x){
+            console.log("a called");
+            console.log(x);
+            x();
+        }
+       
+
+        a(function b(){
+            console.log("b called");       
+        });
+        // b();      -> b is not defined
+    </script>
+</body>
+</html>

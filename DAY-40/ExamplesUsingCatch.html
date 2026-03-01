@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>5 Examples using catch</title>
+</head>
+<body>
+    <script>
+
+// Example 1
+    let p = async () => {
+        try{
+        let api = await (await fetch("https://jsonplaceholder.typicode.com/users")).json();
+           console.log(api);
+       }
+        catch(err){ console.log(err);
+        }
+    }
+    p();
+
+
+// Example 2  (self invoking function)
+    (async function fun(){
+        try{
+            let api = await (await fetch("https://api.spacexdata.com/v4/launches")).json();
+            console.log(api);
+          }
+        catch(err){  console.log("The error is:"+err); }
+        
+    })();
+
+
+// Example 3
+let data = async ()=>{
+    try{
+        let api = await (await fetch("https://pokeap.co/api/v2/pokemon?liit=50")).json();
+        console.log(api);   
+     }
+     catch(err){ console.log("error is :"+err);  }   //error
+    }
+data();
+
+
+// Example 4  (self invoking function)
+    (async function fun(){
+        try{
+            let api = await (await fetch("https://dog.ceo/api/breeds/list/all")).json();
+            console.log(api);
+          }
+        catch(err){  console.log(err); }
+        
+    })();
+
+
+
+// Example 5  (self invoking function)
+    (async function fun(){
+        try{
+            let api = await (await fetch("https://randomuser.me/api/?results=30")).json();
+            console.log(api);
+          }
+        catch(err){  console.log(err); }
+        
+    })();
+
+
+
+// Example 6  (self invoking function)
+    (async function fun(){
+        try{
+            let api = await (await fetch("https://www.breakingbadap.com/api/characters")).json();
+            console.log(api);
+          }
+        catch(err){ console.log("The error is:"+err); }      //error
+        
+    })();
+
+     </script>
+</body>
+</html>

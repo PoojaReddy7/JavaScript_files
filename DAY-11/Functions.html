@@ -1,0 +1,23 @@
+<!-- button 1 -> click to see background color -->
+<!-- button 2 -> click to see date in console -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ONCLICK</title>
+</head>
+<body>
+
+    <button onclick="color()"> Click me</button>
+    <button onclick="date()"> Print date</button>
+
+    <script>
+        function color(){
+            document.body.style.backgroundColor = "lightblue";
+        }
+
+        function date(){
+            console.log(Date());     //output in console
+        }
+    </script>
+</body>
+</html>

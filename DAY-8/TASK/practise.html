@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <h1>Welcome to JS Date Methods</h1>
+    <h2>Today's Date is: <span class="date"></span></h2>
+    <h2>Current Time is: <span class="date"></span></h2>
+    <h2>Both Date and Time is: <span class="date"></span></h2>
+    <h2>Only Date is: <span class="date"></span></h2>
+    <h2>Only year is: <span class="date"></span></h2>
+
+
+    <script>
+        var date = new Date();
+       var res=  document.getElementsByClassName("date");
+
+       res[0].textContent=date.toLocaleDateString();
+       res[1].textContent=date.toLocaleTimeString();
+       res[2].textContent=date.toLocaleString();
+
+       res[3].textContent=date.getDate();
+       res[4].textContent=date.getFullYear();
+    </script>
+</body>
+</html>

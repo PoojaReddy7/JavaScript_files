@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Deep Copy</title>
+</head>
+<body>
+    <script>
+        let obj ={
+            a : 10,
+            b : 20,
+            c : 30,
+
+            course: {
+                frontend:"react",
+                backend:"java",
+
+                database :{
+                    token :"jwt"
+                }
+            }
+        }
+
+        console.log(obj);    
+
+    let copy =JSON.parse(JSON.stringify(obj));      //deep copy
+    console.log(copy);  //course: {frontend: 'react', backend: 'java', database:{token: 'jwt'} frontend:"react"}
+
+
+        obj.course.frontend = "angular";
+        obj.course.database.token = "jsp";
+        console.log(copy);
+
+        // ----------output--------
+        // course: backend : "java"
+        //  database :{token: 'jwt'}
+        // frontend:"react"          -> not changed in copy variable
+    </script>
+
+</body>
+</html>

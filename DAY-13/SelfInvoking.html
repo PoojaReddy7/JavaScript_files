@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>SELF INVOCING</title>
+</head>
+<body>
+    
+    <!-- self invoking function -->
+
+   <script>
+// Immediate invocing ->way1
+    (function hi(){
+        console.log("CALL by using paranthesis. ");
+    })()
+
+
+    //way2
+
+     var f = (function(){         //WRAP THE ENTIRE FUNCTION BY USING PARANTHESIS
+        console.log("FUNCTION EXPRESSION");
+    })()    // CALL BY USING PARANTHESIS
+   </script>
+</body>
+</html>

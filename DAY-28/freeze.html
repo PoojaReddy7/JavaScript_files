@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>freeze</title>
+</head>
+<body>
+   
+    <script>
+        var a = {
+            name: "pooja",
+            age: 20
+        };
+        
+        // console.log(a);
+        //  a.name = "Pooja Reddy"; // this will change the name property
+        // console.log(a);
+
+        Object.freeze(a);
+        a.name = "Pooja Reddy"; // this will not change the name property
+        a.age=50
+
+        console.log(a);
+
+
+//---------------------------- Example-2-------------------------------
+
+        var marker ={
+            name:"camlin",
+            price:40,
+            shape:"round"
+        }
+
+        Object.freeze(marker)
+        marker.price=50;     // no
+        marker.shape="cylinder";     // NO
+        delete marker.price; //no
+       
+    </script>
+</body>
+</html>

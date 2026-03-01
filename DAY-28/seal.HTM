@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>seal</title>
+</head>
+<body>
+ <h1> It is immutable. We cannot change</h1>
+    <p>We can update the existing value but we cannot add nor delete</p>
+
+    <script>
+        var data ={
+            name :"pooja",
+            age: "20"
+        };
+
+        data.name="girls";
+        console.log(data);  
+        
+        Object.seal(data);
+
+         data.name="girls-behave your self";
+        
+         console.log(data);
+
+         //but we can't add new values & we can't update new values.
+
+         data.rollNo=21;
+         console.log(data);
+         
+        
+//---------------------------- Example-2-------------------------------
+
+        var marker ={
+            name:"camlin",
+            price:40,
+            shape:"round"
+        }
+
+        console.log(marker);
+        
+//we can do only updation
+        Object.seal(marker)
+        marker.price=50;     // yes
+        marker.shape="cylinder";     // yes
+
+        delete marker.price; //no
+console.log(marker);
+
+         
+         
+    </script>
+</body>
+</html>

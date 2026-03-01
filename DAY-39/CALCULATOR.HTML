@@ -1,0 +1,146 @@
+<html>
+<head>
+  <!-- <link rel="stylesheet" type="text/css" href="calcss.css"> -->
+   <style>
+    body {
+  font-family: sans-serif;
+  background-color: cyan;
+  margin: 0;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+h1{
+  font-family: time new roman;
+  font-weight: bold;
+}
+input{
+  margin-bottom: 10px;
+}
+
+.calculator {
+  background-color:lightseagreen;
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  width: 10%;
+  height: auto;
+  margin: auto;
+  padding: 30px;
+  margin-top: 10%;
+}
+
+.calculator-buttons {
+  display: grid;
+  column-gap: 5px; 
+  grid-template-columns: repeat(4, 1fr);
+  margin-bottom: 10px;
+
+}
+
+.button {
+  padding: 15px;
+  font-size: 18px;
+  text-align: center;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.button:hover {
+  background-color: lightpink;
+}
+/* Add additional styling as needed */
+   </style>
+</head>
+
+<body>
+  <div class="calculator">
+
+    <h1> Calculator </h1>
+    <input type="text" id="display" disabled size="15">
+    <div class="calculator-buttons">
+      <button onclick="appendNumber('1')"> 1 </button>
+      <button onclick="appendNumber('2')"> 2 </button>
+      <button onclick="appendNumber('3')"> 3 </button>
+      <button onclick="setOperation('+')"> + </button>
+    </div>
+    <div class="calculator-buttons">
+
+      <button onclick="appendNumber('4')"> 4 </button>
+      <button onclick="appendNumber('5')"> 5 </button>
+      <button onclick="appendNumber('6')"> 6 </button>
+      <button onclick="setOperation('-')"> - </button>
+    </div>
+
+    <div class="calculator-buttons">
+      <button onclick="appendNumber('7')"> 7 </button>
+      <button onclick="appendNumber('8')"> 8 </button>
+      <button onclick="appendNumber('9')"> 9 </button>
+      <button onclick="setOperation('*')"> * </button>
+    </div>
+
+    <div class="calculator-buttons">
+      <button onclick="appendNumber('0')">  0 </button>
+      <button onclick="    calculate('=')  ">  = </button>
+      <button onclick="  clearDisplay('c') ">  C </button>
+      <button onclick="setOperation('/')">  / </button>
+    </div>
+  </div>
+
+  <script>
+    let currentInput = '';
+    let currentOperation = null;
+    let previousInput = null;
+
+    function appendNumber(number) {
+      currentInput += number;
+      updateDisplay();
+    }
+
+    function setOperation(operation) {
+      if (currentInput !== '') {
+        currentOperation = operation;
+        previousInput = currentInput;
+        currentInput = '';
+        updateDisplay();
+      }
+    }
+
+    function calculate() {
+      if (currentInput !== '' && previousInput !== null && currentOperation !== null) {
+        switch (currentOperation) {
+          case '+':
+          currentInput = (parseFloat(previousInput) + parseFloat(currentInput)).toString();
+          break;
+          case '-':
+          currentInput = (parseFloat(previousInput) - parseFloat(currentInput)).toString();
+          break;
+          case '*':
+          currentInput = (parseFloat(previousInput) * parseFloat(currentInput)).toString();
+          break;
+          case '/':
+          currentInput = (parseFloat(previousInput) / parseFloat(currentInput)).toString();
+          break;
+        }
+        currentOperation = null;
+        previousInput = null;
+        updateDisplay();
+      }
+    }
+
+    function clearDisplay() {
+      currentInput = '';
+      currentOperation = null;
+      previousInput = null;
+      updateDisplay();
+    }
+
+    function updateDisplay() {
+      document.getElementById('display').value = currentInput !== '' ? currentInput : '0';
+    }
+  </script>
+</body>
+
+
+</html>

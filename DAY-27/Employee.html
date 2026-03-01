@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Document</title>
+</head>
+<h2 id="Address"></h2>
+
+<body>
+    <!--nested object  -->
+    <script>
+        let Employee = {
+            Ename: "John",
+            EmpId: 216810582,
+            Designation: "Developer",
+            DOB: "26 - 2 - 20000",
+            DateOfJoining: "10 - 7 - 2025",
+            Salary: 45000,
+            skills: ["Java,HTML,CSS,Programming"],
+            //nested object
+            empAddress :{
+            Address: "KPHB",
+            area:"5-phase",
+            landMark: "near Nexus mall",
+            city:"Hyderabad",
+            state:"Telangana",
+            pincode:500085,
+            //nested object
+            geo:{
+                lat:"-31.3156",
+                lng:"81.1496"
+              }
+            }
+        }
+        console.log(Employee);
+        console.log(Employee.Ename);
+        console.log(Employee.EmpId);
+        console.log(Employee.Designation);
+        console.log(Employee.skills.toString());
+        console.log(Employee.Salary);
+
+        console.log(Employee.empAddress);
+        console.log(Employee.empAddress.landMark);
+
+        console.log(Employee.empAddress.geo);
+
+        console.log(Employee.empAddress.geo.lat);
+        
+        console.log(Employee.empAddress.city);
+        
+    </script>
+</body>
+
+</html>

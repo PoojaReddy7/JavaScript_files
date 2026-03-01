@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Usning await in just 2 lines</title>
+</head>
+<body>
+    <script>
+
+// let users = async () => {
+//         let api = fetch("https://api.github.com/users")
+//         let response = await api;
+//         console.log(response);
+
+//         let jsonFormat = response.json();
+//         console.log(jsonFormat);
+
+//         let data = await response.json();
+//         console.log(data);     
+// }
+// users();
+
+
+// ---------------------shortcut-------------------------
+ let users = async () => {
+        let api = await fetch("https://api.github.com/users");
+        let jsonFormat = await api.json();
+        console.log(jsonFormat);
+ }
+ users();
+            
+    </script>
+</body>
+</html>

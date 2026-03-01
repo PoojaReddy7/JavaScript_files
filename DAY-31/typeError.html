@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>const value cannot be modified</title>
+</head>
+<body>
+    <script>
+        // a = 10  init
+
+        var val1 = 10;
+        val1 =20;
+        console.log(val1);  //20
+
+        // we can modify the value(ex: girls surname, salary)
+        let val2 = 10;   
+        val2 = 90;
+        console.log(val2); //90
+
+        // we cannot modify const value (ex: aadhar, pincode, pancard)
+        const val3 =10;
+        val3 = 90;
+        console.log(val3); //typeError
+        
+        
+        
+    </script>
+</body>
+</html>

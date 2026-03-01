@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Form</title>
+    <style>
+        #container{
+            display: flex;
+            gap: 20px;
+            flex-direction: column;
+            width: 30vh;
+            justify-content: center;
+            align-items: center;
+            margin-top: 30vh;
+            margin-left: 80vh;
+        }
+
+        input{
+            padding: 10px;
+            border-radius: 10px;
+            border: 1px solid gray;
+        }
+
+       #btn{
+          padding: 10px;
+          border-radius: 20px;
+          color: black;
+          border: none;
+        }
+
+        #btn:hover{
+            color: white;
+            font: 30px;
+            border: 1px solid slategray;
+            background-color: rgb(43, 41, 41);
+        }
+
+    </style>
+</head>
+<body>
+    
+    <div id="container">
+        <input type="text" id="email" placeholder="Enter mail Id">
+        <input type="password" id="password" placeholder="Enter password">
+
+        <button onclick="Clickme()"  id="btn">Login</button>
+        <p id="msg"></p>
+    </div>
+
+    <script>
+
+        function Clickme()
+        {
+            email= document.getElementById("email").value;
+            password= document.getElementById("password").value;
+            text= document.getElementById("msg");
+
+            if(email === ""  ||  password === ""){
+                text.innerHTML="Invalid!.. Login Failed";
+                text.style.color="red";
+            }
+
+            else{
+                text.innerHTML="Login Successfull";
+                text.style.color="Green";
+            }
+        }
+    </script>
+</body>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+   <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // array of the object {array is , separate & object is key colon :}
+        let MultipleEmployees = [{
+            Ename: "John",
+            EmpId: 1582,
+            Designation: "Developer",
+            age:25,
+        },
+        {
+            Ename: "leela",
+            EmpId: 2168,
+            Designation: "Analyst",
+            age:28,
+        },
+        {
+            Ename: "Manasa",
+            EmpId: 6821,
+            Designation: "DBA",
+            age:30,
+        },
+        {
+            Ename: "nihal",
+            EmpId: 391,
+            Designation: "Tester",
+            age:29,
+        }]
+
+        console.log(MultipleEmployees );
+
+        console.log(MultipleEmployees[2]);
+
+        console.log(MultipleEmployees.map(res => res.Ename));
+
+        console.log(MultipleEmployees.filter(res => res.age>25));
+        
+        //By using map,filter array of objects create 25 ex
+        
+
+    </script>
+</body>
+
+</html>

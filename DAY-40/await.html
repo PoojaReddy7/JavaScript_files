@@ -1,0 +1,52 @@
+<!-- to get promise result we will use
+ 1. then method
+ 2. await (use only in async function) -->
+ <!-- if u want your code to be synchronous , use await
+      if u want your code to be asynchronous , use then -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>await -> it will block the code</title>
+</head>
+
+<body>
+    <!-- when there is async there we need to use await.
+        await is used inside a async function -->
+<button onclick="f()" > Click Here (to see successful in console)</button>
+ <script>
+
+// using then
+            let pr = new Promise(resolve=> {
+                resolve("successful");
+            });
+                     //  pr.then(res=>console.log(res));
+            function fun(){
+            pr.then(res=>console.log(res));
+            }
+     fun();
+
+
+// ======================using await===============================
+            let p = new Promise(resolve=> {
+                resolve("successful->using await");
+            });
+
+           async function f(){      //function must be async
+            let result = await p;   //store the reference in one variable
+            console.log(result);
+            }
+ 
+
+    //  async function f(){ 
+    //         console.log( await p);     
+    //         }
+    //  f();
+
+
+
+
+ </script>
+
+</body>
+</html>

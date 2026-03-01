@@ -1,0 +1,34 @@
+<!-- Inner function & Outer function both access outside the function  -->
+
+<!DOCTYPE html>
+<html>
+<head>
+   <title>return keyword</title>
+</head>
+<body>
+    <script>
+        function outer(){
+            console.log("outer called");
+
+            return function inner(){                      //here also we can write return
+                console.log("inner called");
+            }
+            // return inner;          
+        }
+
+        console.log(outer());
+        // outer()()      //-> double invocation method
+
+        let res = outer();
+        console.log(res);
+        res();
+        
+        
+    </script>
+</body>
+</html>
+
+
+create mini application, game, calculator, in js
+examples w.r.t to closures.
+advantages & disadvantages of closures

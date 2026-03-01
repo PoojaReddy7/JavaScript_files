@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document</title>
+</head>
+<body>
+
+    <h1> map( ) is only for array , not for object</h1>
+    <h1> for object use '.' (dot) to extract the data</h1>
+    <h3>Sometimes we also need '[ ]' square braces to retrieve the data. At that time key should be in the form of string</h3>
+
+    <script>
+let data = {
+    name: "pooja",
+    age: 24,
+    city: "bangalore",
+    "d-o-b": "01-01-2004"}
+
+    
+    console.log(data.length); //undefined
+
+    console.log(data); //{name: 'pooja', age: 24, city: 'bangalore', d-o-b: '01-01-2004'}
+    console.log(data.name); //pooja
+    console.log(data["name"]); //pooja
+
+    console.log(data.age); //24 
+    console.log(data["age"]); //24
+
+    console.log(data.city); //bangalore
+    console.log(data["city"]); //bangalore
+    
+    console.log(data["d-o-b"]);   //01-01-2004 
+    //  console.log(data.d-o-b); //NaN (because it is treated as data.d - o - b => 24 - undefined - undefined = NaN)
+    
+// ---------------ADDING---------
+    console.log(data[course="full stack development"]);     //full stack development
+    console.log(data.skills="html,css,js");      //html,css,js
+    
+
+// --------------UPDATING---------
+    console.log(data.age=25);   //25
+    console.log(data["city"]="mumbai");   //mumbai
+    console.log(data["skills"][3]="React");
+
+        // -------update name-------
+    console.log(data["name"]="Pooja Reddy");  //Pooja Reddy
+
+
+
+    // Deleting
+    console.log(delete data.age);  //true
+    console.log(delete data["d-o-b"]);  //true
+    console.log(delete data["skills"]);
+
+    console.log(data);
+
+
+
+    
+    
+    </script>
+</body>
+</html>

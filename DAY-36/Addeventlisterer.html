@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+</head>
+<body>
+    let date= new Date();
+    <h1>addEventListener</h1>
+    <h2 id="date"></h2>
+    <p> click.addEventListener("mouseleave",()=> {
+        document.body.style.background="Yellow"
+    })</p>
+    <button id="click" >click</button>
+    <button id="dblclick" >ddclick</button>
+    <input type="text" id="text">
+    <button id="date">clickdate</button>
+
+    <script>
+    let click=document.getElementById("click");
+    click.addEventListener("mouseover",()=> {
+        document.body.style.background="red"
+    })                                          // when we move te mouse background will becomes Red
+    //--------------------------mouseleave--------------------------------------------------
+     click.addEventListener("mouseleave",()=> {
+        document.body.style.background="Yellow"
+    })                                           // when we leave the mouse ,background will becomes Yellow
+    //---------------------------dbclick-----------------------------------------------------
+   let dblclick=document.getElementById("dblclick")
+   dblclick.addEventListener("dblclick",()=>{
+    document.body.style.background="black"          
+   })
+   //----------------------------------Keyboard events------------------------------------------
+    let text=document.getElementById("text")
+    window.addEventListener("keypress",(event)=>{
+    console.log(event.key);
+    if(event.key==="Enter"){
+        alert("u preesd enter key")
+    } 
+   }
+)
+    let date=document.getElementById("date")
+     date.addEventListener("click",()=>{
+        console.log(new Date());
+        alert(Date())
+     })
+//-----------------------------keypress--------------------------------------
+//---------------------------key
+window.addEventListener("resize",event=>{
+ console.log(window.innerHeight);
+ console.log(window.innerWidth);
+})
+
+
+    
+   </script>
+</body>
+</html>

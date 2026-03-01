@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Document</title>
+
+   <style>
+
+    #parent-container{
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+    }
+    .container
+    {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 50vh;
+        gap: 60px;
+        border: 2px solid;
+    }
+
+    .pos{
+        position: relative;
+        border: 2px solid;
+        height: 20vh;
+        width: 30vh;
+    }
+    .pos img{
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+    }
+
+    .btn{
+        position: absolute;
+        bottom: 0;
+        right: 0;
+    }
+
+    #game{
+        height: 30vh;
+        width: 60vh;
+        border: 2px solid;
+        margin: auto;
+    }
+
+
+
+   </style>
+</head>
+
+<body>
+
+
+    <div id="parent-container">
+
+        <div class="container">
+
+        <div id="rock"  class="pos">
+            <img src="https://imgs.search.brave.com/D_kRyU4GdoaQhaBROZCkSy_W-UCiU68DqosDUUeP-Yk/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90My5m/dGNkbi5uZXQvanBn/LzExLzcyLzU2LzY0/LzM2MF9GXzExNzI1/NjY0MThfdXZEejg0/cDI1ZTFyRkx0U0I0/SWFKSnJ5TGFVMFFa/VEYuanBn" alt="rock">
+            <button class="btn"   onclick="rock()">rock</button>
+        </div>
+
+        <div id="paper"  class="pos">
+            <img src="https://imgs.search.brave.com/Z0VQH_XG3qN94YRUKNw73TYs2sxQeGwB0GeVJZOVmZs/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NTF4eTRPS3JPSEwu/anBn" alt="paper">
+         <button class="btn"  onclick="paper()">paper</button>
+        </div>
+
+        <div id="scissor"  class="pos">
+          <img src="https://imgs.search.brave.com/fSZWhLqZalpRPV5JH5FGdZd1enHsXrrIrFDCDDxPKZA/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMTMy/OTQ2ODI5My9waG90/by93b21hbi1ob2xk/aW5nLXRhaWxvcnMt/c2Npc3NvcnMtaXNv/bGF0ZWQtb24td2hp/dGUtY2xvc2V1cC5q/cGc_cz02MTJ4NjEy/Jnc9MCZrPTIwJmM9/TDItaEhiMlRVM1c0/QXl1TEIzaUNsV3pR/VVJta0dqTUVYTXEx/QXFXMEE1MD0" alt="scissor">
+         <button class="btn"  onclick="scissor()">scissor</button>
+        </div>
+            </div>
+
+
+<!-- random image generation -->
+            <div id="game">
+
+            </div>
+
+
+
+ </div>
+
+    
+    <script>
+
+        function rock(){
+        document.getElementById("game").src='https://imgs.search.brave.com/D_kRyU4GdoaQhaBROZCkSy_W-UCiU68DqosDUUeP-Yk/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90My5m/dGNkbi5uZXQvanBn/LzExLzcyLzU2LzY0/LzM2MF9GXzExNzI1/NjY0MThfdXZEejg0/cDI1ZTFyRkx0U0I0/SWFKSnJ5TGFVMFFa/VEYuanBn';
+        
+        if(true){
+            
+        alert("You won ")
+        // document.getElementById("rock").textContent="You: Rock";
+        //     document.getElementById("rock").textContent="computer: ";
+        }
+
+        else{
+            alert("computer won")
+        }
+    
+    }
+
+         function paper(){
+        document.getElementById("game").src='https://imgs.search.brave.com/Z0VQH_XG3qN94YRUKNw73TYs2sxQeGwB0GeVJZOVmZs/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NTF4eTRPS3JPSEwu/anBn';
+        }
+
+         function scissor(){
+        document.getElementById("game").src='https://imgs.search.brave.com/fSZWhLqZalpRPV5JH5FGdZd1enHsXrrIrFDCDDxPKZA/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMTMy/OTQ2ODI5My9waG90/by93b21hbi1ob2xk/aW5nLXRhaWxvcnMt/c2Npc3NvcnMtaXNv/bGF0ZWQtb24td2hp/dGUtY2xvc2V1cC5q/cGc_cz02MTJ4NjEy/Jnc9MCZrPTIwJmM9/TDItaEhiMlRVM1c0/QXl1TEIzaUNsV3pR/VVJta0dqTUVYTXEx/QXFXMEE1MD0';
+        }
+
+
+    </script>
+</body>
+</html>

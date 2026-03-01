@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+     <title>Document</title>
+    <style>
+        #container {
+            height: 90vh;
+            width: 80%;
+            border: solid;
+            position: relative;
+        }
+    </style>
+</head>
+
+<body>
+    <button onclick="circle()"> Generate Circle</button>
+    <div id="container">    </div>
+
+    <script>
+        function circle() {
+            var circle = document.createElement("div");     //create div for circle & store,it in a variable
+            document.getElementById("container").appendChild(circle);  //target id and append circle to container
+
+            var r = Math.floor(Math.random() * 255);
+            var g = Math.floor(Math.random() * 255);
+            var b = Math.floor(Math.random() * 255); //RGB values between 0 to 255
+            var a = Math.random(); //alpha value between 0 to 1
+
+              var size =   Math.floor(Math.random() * 60); //size between 20 to 120 px
+
+            circle.style.width = size + "px";  //set width and height
+            circle.style.height =size + "px";
+            circle.style.borderRadius = "50%";
+            circle.style.background = `rgba(${r} , ${g} ,${b} , ${a})`; //template literal for background color
+            circle.style.display = "inline-block";
+            circle.style.position = "absolute";
+
+            circle.style.top = Math.random() * 90 + "%";  //to keep circle within container
+            circle.style.left = Math.random() * 90 + "%"; 
+        }
+
+    </script>
+
+</body>
+</html>

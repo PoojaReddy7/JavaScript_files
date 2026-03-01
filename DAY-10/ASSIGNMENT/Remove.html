@@ -1,0 +1,21 @@
+<!-- Remove duplicates from a string  -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Remove Duplicates</title>
+</head>
+<body>
+    
+    <script>
+        var str = prompt("Enter a string to remove duplicates");
+        var newstr = "";
+        for(var i=0; i<str.length; i++){
+            if(newstr.indexOf(str[i]) == -1){
+                newstr += str[i];
+            }
+        }
+        console.log("String after removing duplicates: " + newstr);
+    </script>
+</body>
+</html>

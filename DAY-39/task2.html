@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+   <title>API Fetching</title>
+</head>
+
+<body>
+
+    <script>
+        //-------------------------1-------------------------------------
+        let Api = fetch("https://restcountries.com/v3.1/all?fields=name,region,population,flags,area,capital ")
+        console.log(Api);
+
+        Api.then((res) => res.json()).then(data => {
+            console.log(data)
+            console.log(data.map(data => data.region));
+            //list all country names
+            console.log(data.map(data => data.name.common));
+            //countries in Asia
+            console.log(data.filter(data => data.region === "Asia"));
+            //total population
+            console.log(data.reduce((acc, val) => (acc + val.population), 0))
+            //sort countries by population
+            console.log(data.sort((a, b) => a.population - b.population));
+        });
+
+
+// -------------------------2-------------------------------------
+        let dummyjson = fetch("https://dummyjson.com/users")
+        console.log(dummyjson);
+
+        dummyjson.then((res) => res.json()).then(dummy => {
+            console.log(dummy)
+            //list all firstnames
+            console.log(dummy.users.map(user => user.firstName));
+            //users age > 30
+            console.log(dummy.users.filter(user => user.age > 30));
+            //reduce() average age
+            console.log(dummy.users.reduce((acc, val) => acc + val.age, 0));
+
+            const totalAge = dummy.users.reduce((acc, val) => acc + val.age, 0);
+            const averageAge = totalAge / dummy.users.length;
+            console.log("Average age:", averageAge);
+
+        });
+
+
+/*  let api4=fetch("https://dummyjson.com/users")
+    console.log(api4);
+    api4.then(res => res.json())
+   .then(data => {
+    console.log(data);
+    let firstName = data.users.map(user => user.firstName);
+        console.log("First Name:", firstName) 
+    let result = data.users.filter(user => user.age > 30);
+    console.log("Age > 30:", result); 
+   let avgAge = data.users.reduce((acc, user) => acc + user.age, 0) / data.users.length;
+    console.log("Average Age:", Math.floor(avgAge));
+     });*/
+    </script>
+</body>
+
+</html>

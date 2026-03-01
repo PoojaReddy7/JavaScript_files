@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>login</title>
+    <style>
+        #text{
+            height: 20px;
+            width: 900px;
+            font-size: 1.2rem;
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome to login page</h1>
+    <form action="">
+        <input type = "text" placeholder="username"  id="textField" required>
+        <br><br>
+        <input type = "password" placeholder="password"  id="passwordField" required>
+        <br><br>
+
+        <div id="text">
+            <p id="msg"> </p>
+         </div>
+
+        <button onclick = "login()"> Submit </button>
+    </form>
+
+    <p>new user? <a href="registration.html">Register</a></p>
+
+    <script>
+        let login=()=>{
+            let textField=document.getElementById("textField").value;
+            let passwordField=document.getElementById("passwordField").value;
+           
+           let regName= localStorage.getItem("username")
+           let regPassword= localStorage.getItem("password")
+           let regRe_Password= localStorage.getItem("reEnter_password")
+
+        //    if(textField===regName  &&  passwordField===regPassword){
+        //     alert("Login  successfull..")
+        //    }
+            if(textField!=regName){
+            // alert("UserName is incorrect..")
+            document.getElementById("msg").textContent="UserName is incorrect..";
+           }
+
+           else if(passwordField!=regPassword){
+            // alert("Password is incorrect..")
+             document.getElementById("msg").textContent="Password is incorrect..";
+           }
+           else{
+             alert("Login  successfull..")
+           }
+        
+    }
+              
+    </script>
+</body>
+</html>

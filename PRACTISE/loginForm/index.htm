@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>  
+  <title>Browser</title>
+ </head>
+
+<body>
+  <form onsubmit="return fun()"> 
+     <input type="text" required  id="name"> NAME
+      <br>  <br>
+         <input type="password" required id="password"> Password
+  
+        <br>
+        <button type="submit" id="btn">login </button>
+     </form>
+
+  <script>
+          
+
+    
+    function fun(){
+
+        var btn = document.getElementById("btn");
+          var name = document.getElementById("name").value;
+          var password = document.getElementById("password").value;
+          
+    	        if(password === ""   &&   name === ""){
+    		          alert("fill the fields");
+                  return false;
+    	          }
+    
+    	        else{
+    		          alert("login successful");
+                  return true;
+    	         }
+
+         }
+          
+        </script>
+</body>
+
+</html>

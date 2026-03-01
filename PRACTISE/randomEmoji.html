@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Document</title>
+
+   <style>
+    #box{
+        height: 200px;
+        width : 200px;
+        border: 2px solid;
+    }
+
+   </style>
+</head>
+<body>
+
+<div id="box"> </div>
+<button id="btn" onclick="fun()"> Click Me</button>
+
+    <script>
+        let arr=['😁' , '🤝 ', ' 😅', '🤥 ', '🤔']
+        let element =document.getElementById("box")
+            element.textContent="🥶";
+        element.style.textAlign='center'
+        element.style.fontSize='100px';
+
+        function fun(){
+            element.textContent= arr[Math.floor(Math.random()*5)];
+        }
+
+    </script>
+</body>
+</html>

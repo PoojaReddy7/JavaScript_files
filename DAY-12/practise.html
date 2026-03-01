@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document</title>
+</head>
+
+<body>
+    <div id="place"> hrrrrrrrrrrr</div>
+    <button id="btn" onclick="fun()"> click me </button>
+
+    
+    <script> 
+
+        function fun(){
+            var red =Math.floor(Math.random()*256);            
+            var green=Math.floor(Math.random()*256);
+            var blue = Math.floor(Math.random()*256);
+
+            document.getElementById("place").style.background=`rgb(${red}, ${green}, ${blue})`;
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <title>sort 5 Examples</title>
+</head>
+<body>
+    <script>
+        // example-1
+        const names = ["Pooja", "Ravi", "Sneha", "Arjun"];
+const sortedNames = names.sort();
+console.log(sortedNames);
+
+// example-2
+
+const numbers = [40, 100, 1, 5, 25];
+
+const sortedNumbers = numbers.sort((a, b) => a - b);
+
+console.log(sortedNumbers);
+
+
+// example-3
+const num = [40, 100, 1, 5, 25];
+
+const sortedDesc = num.sort((a, b) => b - a);
+
+console.log(sortedDesc);
+
+// example-4
+const products = [
+  { item: "Laptop", price: 800 },
+  { item: "Phone", price: 500 },
+  { item: "Tablet", price: 300 }
+];
+
+const sortedByPrice = products.sort((a, b) => a.price - b.price);
+
+console.log(sortedByPrice);
+
+
+// example-5
+const words = ["apple", "banana", "kiwi", "mango"];
+
+const sortedByLength = words.sort((a, b) => a.length - b.length);
+
+console.log(sortedByLength);
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Stop Timer</title>
+</head>
+<body>
+    <h1 id="timer"></h1>
+    <button onclick="start()">Start</button>
+    <button onclick="stop()">Stop</button>
+    <script>
+        var count=0;
+        var timer=document.getElementById("timer");
+        timer.textContent=count;
+        var x;
+        var start=()=>
+           x=setInterval(()=>timer.textContent=count++,1000);
+        var stop=()=>
+           clearInterval(x);
+    </script>
+</body>
+</html>

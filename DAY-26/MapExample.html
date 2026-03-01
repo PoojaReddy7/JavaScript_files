@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // Example-1
+        const prices = [100, 200, 300];
+        const pricesWithGST = prices.map(price => price * 1.18);
+        console.log(pricesWithGST);
+
+
+        // Example-2
+        const emails = ["pooja@gmail.com", "ravi@yahoo.com", "sneha@outlook.com"];
+        const domains = emails.map(email => email.split("@")[1]);
+        console.log(domains);
+
+
+        // Example-3
+        const websites = ["google.com", "naukri.com", "virtusa.com"];
+        const links = websites.map(site => `https://${site}`);
+        console.log(links);
+
+
+        // Example-4
+        const inventory = [
+                            { item: "Laptop", stock: 5 },
+                            { item: "Phone", stock: 0 },
+                            { item: "Tablet", stock: 3 }
+                        ];
+
+                const productNames = inventory.map(product => product.item);
+                console.log(productNames);
+
+                
+        // Example-5
+        const names = ["pooja", "ravi", "arjun"];
+        const upperNames = names.map(name => name.toUpperCase());
+        console.log(upperNames);
+
+    </script>
+</body>
+</html>

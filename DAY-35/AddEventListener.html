@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>AddEventListener</title>
+</head>
+<body>
+
+    <button id="dDate1">Click Here to Change Background Color</button>
+    <button id="dDate2">Click Here to Change Background Color</button>
+
+
+    <script>
+
+        let displayDate = document.getElementById("dDate1"); // get the button using id
+
+// click event
+        displayDate.addEventListener("click", function(){
+            document.body.style.background = "lightblue";   // change background color on click
+        });
+
+        // double click event
+         let displayDate1 = document.getElementById("dDate2");  // get the button using id
+        displayDate1.addEventListener("dblclick", () => {      
+            document.body.style.backgroundColor = "yellow";     // change background color on double click
+        });
+
+    </script>
+</body>
+</html>
+
+

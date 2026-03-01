@@ -1,0 +1,19 @@
+<!-- Clear Interval -> it will accepts reference of setInterval .  -->
+<!-- 1000 is equal to 1 minute -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Clear Interval</title>
+</head>
+<body>
+    
+    <button onclick="stop()"> stop</button>
+    <script>
+        var res =  setInterval(() => console.log("heyyy..."),1000)      //arrow function
+
+        function stop(){
+            clearInterval(res)
+        }
+    </script>
+</body>
+</html>

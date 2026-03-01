@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>parse</title>
+</head>
+<body>
+
+    <h1>Parse:</h1>
+    <h2> Converts JSON object IN TO Java Script object(NORMAL OBJECT) </h2>
+    <P>Previous we need to stringify then parse it.</P>
+
+    <script>
+        let obj= {
+            name : 'vivek',
+            age  :  19 ,
+            hobbies : 'chess'
+        }
+
+        // console.log(JSON.stringify(obj));
+        let JsonFormatObject = JSON.stringify(obj);    //json object
+        console.log("JsonFormatObject" ,JsonFormatObject);
+
+        // parse -> to convert in to normal object
+        console.log(JSON.parse(JsonFormatObject));
+        
+        // in single line
+        console.log(JSON.parse(JSON.stringify(obj)));    //normal object
+        
+        
+    </script>
+    
+</body>
+</html>

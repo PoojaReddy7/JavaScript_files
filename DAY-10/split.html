@@ -1,0 +1,31 @@
+<!-- - There are 3 cuts (because " is " appears 3 times).
+- Cuts produce 4 pieces.
+- So sentence.split(" is ").length = 4.
+- To get the count of " is ", you subtract 1 → 3. -->
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SPLIT()</title>
+</head>
+<body>
+    
+    <script>
+        var str="Hello World, welcome to the universe.";
+        var res=str.split(" ");
+        console.log(res);
+
+        console.log(str.split("to the"));  // ['Hello World, welcome ', ' universe.']
+
+        var str2="apple, banana, cherry, date";
+        var res2=str2.split(", ");
+        console.log(res2);  // ['apple', 'banana', 'cherry', 'date']
+
+        var str3="one|two|three|four";
+        var res3=str3.split("|");
+        console.log(res3);  // ['one', 'two', 'three', 'four']
+        
+    </script>
+</body>
+</html>
